@@ -1,0 +1,12 @@
+skill,degree,total_frequency
+AWS,10,20638
+GCP,10,20552
+TensorFlow,10,20552
+Azure,10,20517
+Scikit-learn,10,20511
+NLP,10,20414
+Python,10,20396
+SQL,10,20322
+Computer Vision,10,20313
+R,10,20205
+PyTorch,10,20185

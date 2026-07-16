@@ -1,0 +1,13 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+html {
+  filter: invert(1) hue-rotate(180deg);
+  background: white; /* Ensure the background base is solid for inversion */
+}
+
+/* Ensure images don't get inverted twice or look weird */
+img, video, iframe {
+  filter: invert(1) hue-rotate(180deg);
+}

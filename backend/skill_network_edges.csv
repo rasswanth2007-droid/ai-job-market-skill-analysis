@@ -1,0 +1,56 @@
+skill_a,skill_b,weight
+AWS,GCP,7892
+AWS,NLP,7875
+AWS,TensorFlow,7862
+Azure,Scikit-learn,7861
+AWS,Scikit-learn,7857
+Scikit-learn,TensorFlow,7853
+AWS,Azure,7831
+NLP,TensorFlow,7813
+AWS,Computer Vision,7812
+GCP,Python,7780
+NLP,Scikit-learn,7778
+GCP,TensorFlow,7777
+PyTorch,TensorFlow,7773
+Azure,GCP,7761
+Azure,SQL,7754
+Azure,NLP,7751
+Azure,Python,7747
+GCP,Scikit-learn,7732
+GCP,NLP,7726
+AWS,Python,7720
+Azure,TensorFlow,7720
+Python,TensorFlow,7720
+Computer Vision,GCP,7716
+GCP,SQL,7713
+Python,Scikit-learn,7710
+Computer Vision,TensorFlow,7708
+AWS,R,7699
+R,TensorFlow,7698
+Computer Vision,NLP,7695
+Scikit-learn,SQL,7695
+NLP,SQL,7692
+AWS,SQL,7679
+R,Scikit-learn,7679
+Azure,Computer Vision,7669
+Computer Vision,Scikit-learn,7663
+AWS,PyTorch,7647
+SQL,TensorFlow,7644
+Azure,R,7643
+Python,R,7643
+GCP,PyTorch,7642
+Computer Vision,SQL,7626
+Python,PyTorch,7619
+Azure,PyTorch,7614
+NLP,Python,7610
+NLP,R,7608
+Python,SQL,7602
+R,SQL,7590
+GCP,R,7582
+Computer Vision,R,7563
+PyTorch,Scikit-learn,7559
+PyTorch,R,7548
+Computer Vision,Python,7529
+NLP,PyTorch,7523
+PyTorch,SQL,7514
+Computer Vision,PyTorch,7505

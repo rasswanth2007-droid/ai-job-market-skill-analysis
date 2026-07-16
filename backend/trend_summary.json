@@ -1,0 +1,4771 @@
+{
+  "top30_overall": [
+    {
+      "skill": "AWS",
+      "frequency": 20638,
+      "rank": 1
+    },
+    {
+      "skill": "GCP",
+      "frequency": 20552,
+      "rank": 2
+    },
+    {
+      "skill": "TensorFlow",
+      "frequency": 20552,
+      "rank": 3
+    },
+    {
+      "skill": "Azure",
+      "frequency": 20517,
+      "rank": 4
+    },
+    {
+      "skill": "Scikit-learn",
+      "frequency": 20511,
+      "rank": 5
+    },
+    {
+      "skill": "NLP",
+      "frequency": 20414,
+      "rank": 6
+    },
+    {
+      "skill": "Python",
+      "frequency": 20396,
+      "rank": 7
+    },
+    {
+      "skill": "SQL",
+      "frequency": 20322,
+      "rank": 8
+    },
+    {
+      "skill": "Computer Vision",
+      "frequency": 20313,
+      "rank": 9
+    },
+    {
+      "skill": "R",
+      "frequency": 20205,
+      "rank": 10
+    },
+    {
+      "skill": "PyTorch",
+      "frequency": 20185,
+      "rank": 11
+    }
+  ],
+  "skill_by_year": [
+    {
+      "posted_year": 2020,
+      "skill": "Azure",
+      "frequency": 2997,
+      "total_jobs": 7205,
+      "pct_of_jobs": 41.6
+    },
+    {
+      "posted_year": 2020,
+      "skill": "Scikit-learn",
+      "frequency": 2978,
+      "total_jobs": 7205,
+      "pct_of_jobs": 41.33
+    },
+    {
+      "posted_year": 2020,
+      "skill": "AWS",
+      "frequency": 2969,
+      "total_jobs": 7205,
+      "pct_of_jobs": 41.21
+    },
+    {
+      "posted_year": 2020,
+      "skill": "NLP",
+      "frequency": 2969,
+      "total_jobs": 7205,
+      "pct_of_jobs": 41.21
+    },
+    {
+      "posted_year": 2020,
+      "skill": "SQL",
+      "frequency": 2967,
+      "total_jobs": 7205,
+      "pct_of_jobs": 41.18
+    },
+    {
+      "posted_year": 2020,
+      "skill": "TensorFlow",
+      "frequency": 2958,
+      "total_jobs": 7205,
+      "pct_of_jobs": 41.05
+    },
+    {
+      "posted_year": 2020,
+      "skill": "Computer Vision",
+      "frequency": 2938,
+      "total_jobs": 7205,
+      "pct_of_jobs": 40.78
+    },
+    {
+      "posted_year": 2020,
+      "skill": "Python",
+      "frequency": 2932,
+      "total_jobs": 7205,
+      "pct_of_jobs": 40.69
+    },
+    {
+      "posted_year": 2020,
+      "skill": "GCP",
+      "frequency": 2931,
+      "total_jobs": 7205,
+      "pct_of_jobs": 40.68
+    },
+    {
+      "posted_year": 2020,
+      "skill": "PyTorch",
+      "frequency": 2905,
+      "total_jobs": 7205,
+      "pct_of_jobs": 40.32
+    },
+    {
+      "posted_year": 2020,
+      "skill": "R",
+      "frequency": 2893,
+      "total_jobs": 7205,
+      "pct_of_jobs": 40.15
+    },
+    {
+      "posted_year": 2021,
+      "skill": "GCP",
+      "frequency": 2968,
+      "total_jobs": 7128,
+      "pct_of_jobs": 41.64
+    },
+    {
+      "posted_year": 2021,
+      "skill": "TensorFlow",
+      "frequency": 2964,
+      "total_jobs": 7128,
+      "pct_of_jobs": 41.58
+    },
+    {
+      "posted_year": 2021,
+      "skill": "AWS",
+      "frequency": 2947,
+      "total_jobs": 7128,
+      "pct_of_jobs": 41.34
+    },
+    {
+      "posted_year": 2021,
+      "skill": "Scikit-learn",
+      "frequency": 2944,
+      "total_jobs": 7128,
+      "pct_of_jobs": 41.3
+    },
+    {
+      "posted_year": 2021,
+      "skill": "Azure",
+      "frequency": 2919,
+      "total_jobs": 7128,
+      "pct_of_jobs": 40.95
+    },
+    {
+      "posted_year": 2021,
+      "skill": "Computer Vision",
+      "frequency": 2908,
+      "total_jobs": 7128,
+      "pct_of_jobs": 40.8
+    },
+    {
+      "posted_year": 2021,
+      "skill": "SQL",
+      "frequency": 2905,
+      "total_jobs": 7128,
+      "pct_of_jobs": 40.75
+    },
+    {
+      "posted_year": 2021,
+      "skill": "Python",
+      "frequency": 2897,
+      "total_jobs": 7128,
+      "pct_of_jobs": 40.64
+    },
+    {
+      "posted_year": 2021,
+      "skill": "PyTorch",
+      "frequency": 2892,
+      "total_jobs": 7128,
+      "pct_of_jobs": 40.57
+    },
+    {
+      "posted_year": 2021,
+      "skill": "R",
+      "frequency": 2873,
+      "total_jobs": 7128,
+      "pct_of_jobs": 40.31
+    },
+    {
+      "posted_year": 2021,
+      "skill": "NLP",
+      "frequency": 2832,
+      "total_jobs": 7128,
+      "pct_of_jobs": 39.73
+    },
+    {
+      "posted_year": 2022,
+      "skill": "NLP",
+      "frequency": 3003,
+      "total_jobs": 7135,
+      "pct_of_jobs": 42.09
+    },
+    {
+      "posted_year": 2022,
+      "skill": "Scikit-learn",
+      "frequency": 2954,
+      "total_jobs": 7135,
+      "pct_of_jobs": 41.4
+    },
+    {
+      "posted_year": 2022,
+      "skill": "Computer Vision",
+      "frequency": 2942,
+      "total_jobs": 7135,
+      "pct_of_jobs": 41.23
+    },
+    {
+      "posted_year": 2022,
+      "skill": "AWS",
+      "frequency": 2929,
+      "total_jobs": 7135,
+      "pct_of_jobs": 41.05
+    },
+    {
+      "posted_year": 2022,
+      "skill": "GCP",
+      "frequency": 2927,
+      "total_jobs": 7135,
+      "pct_of_jobs": 41.02
+    },
+    {
+      "posted_year": 2022,
+      "skill": "TensorFlow",
+      "frequency": 2917,
+      "total_jobs": 7135,
+      "pct_of_jobs": 40.88
+    },
+    {
+      "posted_year": 2022,
+      "skill": "R",
+      "frequency": 2914,
+      "total_jobs": 7135,
+      "pct_of_jobs": 40.84
+    },
+    {
+      "posted_year": 2022,
+      "skill": "SQL",
+      "frequency": 2907,
+      "total_jobs": 7135,
+      "pct_of_jobs": 40.74
+    },
+    {
+      "posted_year": 2022,
+      "skill": "Azure",
+      "frequency": 2906,
+      "total_jobs": 7135,
+      "pct_of_jobs": 40.73
+    },
+    {
+      "posted_year": 2022,
+      "skill": "Python",
+      "frequency": 2902,
+      "total_jobs": 7135,
+      "pct_of_jobs": 40.67
+    },
+    {
+      "posted_year": 2022,
+      "skill": "PyTorch",
+      "frequency": 2865,
+      "total_jobs": 7135,
+      "pct_of_jobs": 40.15
+    },
+    {
+      "posted_year": 2023,
+      "skill": "Azure",
+      "frequency": 2941,
+      "total_jobs": 7035,
+      "pct_of_jobs": 41.81
+    },
+    {
+      "posted_year": 2023,
+      "skill": "NLP",
+      "frequency": 2937,
+      "total_jobs": 7035,
+      "pct_of_jobs": 41.75
+    },
+    {
+      "posted_year": 2023,
+      "skill": "SQL",
+      "frequency": 2898,
+      "total_jobs": 7035,
+      "pct_of_jobs": 41.19
+    },
+    {
+      "posted_year": 2023,
+      "skill": "Scikit-learn",
+      "frequency": 2891,
+      "total_jobs": 7035,
+      "pct_of_jobs": 41.09
+    },
+    {
+      "posted_year": 2023,
+      "skill": "TensorFlow",
+      "frequency": 2877,
+      "total_jobs": 7035,
+      "pct_of_jobs": 40.9
+    },
+    {
+      "posted_year": 2023,
+      "skill": "GCP",
+      "frequency": 2869,
+      "total_jobs": 7035,
+      "pct_of_jobs": 40.78
+    },
+    {
+      "posted_year": 2023,
+      "skill": "AWS",
+      "frequency": 2860,
+      "total_jobs": 7035,
+      "pct_of_jobs": 40.65
+    },
+    {
+      "posted_year": 2023,
+      "skill": "Computer Vision",
+      "frequency": 2847,
+      "total_jobs": 7035,
+      "pct_of_jobs": 40.47
+    },
+    {
+      "posted_year": 2023,
+      "skill": "PyTorch",
+      "frequency": 2842,
+      "total_jobs": 7035,
+      "pct_of_jobs": 40.4
+    },
+    {
+      "posted_year": 2023,
+      "skill": "R",
+      "frequency": 2801,
+      "total_jobs": 7035,
+      "pct_of_jobs": 39.82
+    },
+    {
+      "posted_year": 2023,
+      "skill": "Python",
+      "frequency": 2777,
+      "total_jobs": 7035,
+      "pct_of_jobs": 39.47
+    },
+    {
+      "posted_year": 2024,
+      "skill": "AWS",
+      "frequency": 3079,
+      "total_jobs": 7312,
+      "pct_of_jobs": 42.11
+    },
+    {
+      "posted_year": 2024,
+      "skill": "Python",
+      "frequency": 3008,
+      "total_jobs": 7312,
+      "pct_of_jobs": 41.14
+    },
+    {
+      "posted_year": 2024,
+      "skill": "Azure",
+      "frequency": 2994,
+      "total_jobs": 7312,
+      "pct_of_jobs": 40.95
+    },
+    {
+      "posted_year": 2024,
+      "skill": "Scikit-learn",
+      "frequency": 2982,
+      "total_jobs": 7312,
+      "pct_of_jobs": 40.78
+    },
+    {
+      "posted_year": 2024,
+      "skill": "GCP",
+      "frequency": 2970,
+      "total_jobs": 7312,
+      "pct_of_jobs": 40.62
+    },
+    {
+      "posted_year": 2024,
+      "skill": "Computer Vision",
+      "frequency": 2954,
+      "total_jobs": 7312,
+      "pct_of_jobs": 40.4
+    },
+    {
+      "posted_year": 2024,
+      "skill": "R",
+      "frequency": 2954,
+      "total_jobs": 7312,
+      "pct_of_jobs": 40.4
+    },
+    {
+      "posted_year": 2024,
+      "skill": "TensorFlow",
+      "frequency": 2948,
+      "total_jobs": 7312,
+      "pct_of_jobs": 40.32
+    },
+    {
+      "posted_year": 2024,
+      "skill": "NLP",
+      "frequency": 2937,
+      "total_jobs": 7312,
+      "pct_of_jobs": 40.17
+    },
+    {
+      "posted_year": 2024,
+      "skill": "PyTorch",
+      "frequency": 2933,
+      "total_jobs": 7312,
+      "pct_of_jobs": 40.11
+    },
+    {
+      "posted_year": 2024,
+      "skill": "SQL",
+      "frequency": 2929,
+      "total_jobs": 7312,
+      "pct_of_jobs": 40.06
+    },
+    {
+      "posted_year": 2025,
+      "skill": "GCP",
+      "frequency": 2939,
+      "total_jobs": 7043,
+      "pct_of_jobs": 41.73
+    },
+    {
+      "posted_year": 2025,
+      "skill": "Python",
+      "frequency": 2910,
+      "total_jobs": 7043,
+      "pct_of_jobs": 41.32
+    },
+    {
+      "posted_year": 2025,
+      "skill": "TensorFlow",
+      "frequency": 2910,
+      "total_jobs": 7043,
+      "pct_of_jobs": 41.32
+    },
+    {
+      "posted_year": 2025,
+      "skill": "PyTorch",
+      "frequency": 2870,
+      "total_jobs": 7043,
+      "pct_of_jobs": 40.75
+    },
+    {
+      "posted_year": 2025,
+      "skill": "Azure",
+      "frequency": 2866,
+      "total_jobs": 7043,
+      "pct_of_jobs": 40.69
+    },
+    {
+      "posted_year": 2025,
+      "skill": "AWS",
+      "frequency": 2863,
+      "total_jobs": 7043,
+      "pct_of_jobs": 40.65
+    },
+    {
+      "posted_year": 2025,
+      "skill": "Scikit-learn",
+      "frequency": 2861,
+      "total_jobs": 7043,
+      "pct_of_jobs": 40.62
+    },
+    {
+      "posted_year": 2025,
+      "skill": "SQL",
+      "frequency": 2857,
+      "total_jobs": 7043,
+      "pct_of_jobs": 40.57
+    },
+    {
+      "posted_year": 2025,
+      "skill": "R",
+      "frequency": 2853,
+      "total_jobs": 7043,
+      "pct_of_jobs": 40.51
+    },
+    {
+      "posted_year": 2025,
+      "skill": "NLP",
+      "frequency": 2851,
+      "total_jobs": 7043,
+      "pct_of_jobs": 40.48
+    },
+    {
+      "posted_year": 2025,
+      "skill": "Computer Vision",
+      "frequency": 2819,
+      "total_jobs": 7043,
+      "pct_of_jobs": 40.03
+    },
+    {
+      "posted_year": 2026,
+      "skill": "AWS",
+      "frequency": 2991,
+      "total_jobs": 7142,
+      "pct_of_jobs": 41.88
+    },
+    {
+      "posted_year": 2026,
+      "skill": "TensorFlow",
+      "frequency": 2978,
+      "total_jobs": 7142,
+      "pct_of_jobs": 41.7
+    },
+    {
+      "posted_year": 2026,
+      "skill": "Python",
+      "frequency": 2970,
+      "total_jobs": 7142,
+      "pct_of_jobs": 41.58
+    },
+    {
+      "posted_year": 2026,
+      "skill": "GCP",
+      "frequency": 2948,
+      "total_jobs": 7142,
+      "pct_of_jobs": 41.28
+    },
+    {
+      "posted_year": 2026,
+      "skill": "R",
+      "frequency": 2917,
+      "total_jobs": 7142,
+      "pct_of_jobs": 40.84
+    },
+    {
+      "posted_year": 2026,
+      "skill": "Computer Vision",
+      "frequency": 2905,
+      "total_jobs": 7142,
+      "pct_of_jobs": 40.67
+    },
+    {
+      "posted_year": 2026,
+      "skill": "Scikit-learn",
+      "frequency": 2901,
+      "total_jobs": 7142,
+      "pct_of_jobs": 40.62
+    },
+    {
+      "posted_year": 2026,
+      "skill": "Azure",
+      "frequency": 2894,
+      "total_jobs": 7142,
+      "pct_of_jobs": 40.52
+    },
+    {
+      "posted_year": 2026,
+      "skill": "NLP",
+      "frequency": 2885,
+      "total_jobs": 7142,
+      "pct_of_jobs": 40.39
+    },
+    {
+      "posted_year": 2026,
+      "skill": "PyTorch",
+      "frequency": 2878,
+      "total_jobs": 7142,
+      "pct_of_jobs": 40.3
+    },
+    {
+      "posted_year": 2026,
+      "skill": "SQL",
+      "frequency": 2859,
+      "total_jobs": 7142,
+      "pct_of_jobs": 40.03
+    }
+  ],
+  "skill_by_country": [
+    {
+      "country": "Australia",
+      "skill": "GCP",
+      "frequency": 3468
+    },
+    {
+      "country": "Australia",
+      "skill": "Azure",
+      "frequency": 3431
+    },
+    {
+      "country": "Australia",
+      "skill": "AWS",
+      "frequency": 3425
+    },
+    {
+      "country": "Australia",
+      "skill": "NLP",
+      "frequency": 3419
+    },
+    {
+      "country": "Australia",
+      "skill": "Computer Vision",
+      "frequency": 3381
+    },
+    {
+      "country": "Australia",
+      "skill": "TensorFlow",
+      "frequency": 3378
+    },
+    {
+      "country": "Australia",
+      "skill": "Scikit-learn",
+      "frequency": 3369
+    },
+    {
+      "country": "Australia",
+      "skill": "PyTorch",
+      "frequency": 3359
+    },
+    {
+      "country": "Australia",
+      "skill": "Python",
+      "frequency": 3334
+    },
+    {
+      "country": "Australia",
+      "skill": "SQL",
+      "frequency": 3318
+    },
+    {
+      "country": "Australia",
+      "skill": "R",
+      "frequency": 3300
+    },
+    {
+      "country": "Canada",
+      "skill": "AWS",
+      "frequency": 3449
+    },
+    {
+      "country": "Canada",
+      "skill": "TensorFlow",
+      "frequency": 3437
+    },
+    {
+      "country": "Canada",
+      "skill": "Scikit-learn",
+      "frequency": 3410
+    },
+    {
+      "country": "Canada",
+      "skill": "R",
+      "frequency": 3399
+    },
+    {
+      "country": "Canada",
+      "skill": "NLP",
+      "frequency": 3390
+    },
+    {
+      "country": "Canada",
+      "skill": "Azure",
+      "frequency": 3378
+    },
+    {
+      "country": "Canada",
+      "skill": "PyTorch",
+      "frequency": 3378
+    },
+    {
+      "country": "Canada",
+      "skill": "Python",
+      "frequency": 3362
+    },
+    {
+      "country": "Canada",
+      "skill": "Computer Vision",
+      "frequency": 3338
+    },
+    {
+      "country": "Canada",
+      "skill": "GCP",
+      "frequency": 3334
+    },
+    {
+      "country": "Canada",
+      "skill": "SQL",
+      "frequency": 3332
+    },
+    {
+      "country": "Germany",
+      "skill": "GCP",
+      "frequency": 3500
+    },
+    {
+      "country": "Germany",
+      "skill": "TensorFlow",
+      "frequency": 3464
+    },
+    {
+      "country": "Germany",
+      "skill": "Scikit-learn",
+      "frequency": 3450
+    },
+    {
+      "country": "Germany",
+      "skill": "SQL",
+      "frequency": 3440
+    },
+    {
+      "country": "Germany",
+      "skill": "Python",
+      "frequency": 3425
+    },
+    {
+      "country": "Germany",
+      "skill": "Computer Vision",
+      "frequency": 3418
+    },
+    {
+      "country": "Germany",
+      "skill": "AWS",
+      "frequency": 3406
+    },
+    {
+      "country": "Germany",
+      "skill": "Azure",
+      "frequency": 3359
+    },
+    {
+      "country": "Germany",
+      "skill": "PyTorch",
+      "frequency": 3355
+    },
+    {
+      "country": "Germany",
+      "skill": "NLP",
+      "frequency": 3349
+    },
+    {
+      "country": "Germany",
+      "skill": "R",
+      "frequency": 3340
+    },
+    {
+      "country": "India",
+      "skill": "NLP",
+      "frequency": 3471
+    },
+    {
+      "country": "India",
+      "skill": "AWS",
+      "frequency": 3466
+    },
+    {
+      "country": "India",
+      "skill": "Azure",
+      "frequency": 3461
+    },
+    {
+      "country": "India",
+      "skill": "GCP",
+      "frequency": 3445
+    },
+    {
+      "country": "India",
+      "skill": "Python",
+      "frequency": 3405
+    },
+    {
+      "country": "India",
+      "skill": "R",
+      "frequency": 3395
+    },
+    {
+      "country": "India",
+      "skill": "Scikit-learn",
+      "frequency": 3392
+    },
+    {
+      "country": "India",
+      "skill": "TensorFlow",
+      "frequency": 3392
+    },
+    {
+      "country": "India",
+      "skill": "SQL",
+      "frequency": 3373
+    },
+    {
+      "country": "India",
+      "skill": "Computer Vision",
+      "frequency": 3369
+    },
+    {
+      "country": "India",
+      "skill": "PyTorch",
+      "frequency": 3332
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "Azure",
+      "frequency": 3555
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "SQL",
+      "frequency": 3522
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "Python",
+      "frequency": 3477
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "Scikit-learn",
+      "frequency": 3475
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "TensorFlow",
+      "frequency": 3462
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "GCP",
+      "frequency": 3459
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "NLP",
+      "frequency": 3455
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "AWS",
+      "frequency": 3424
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "R",
+      "frequency": 3419
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "PyTorch",
+      "frequency": 3418
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "Computer Vision",
+      "frequency": 3413
+    },
+    {
+      "country": "United States",
+      "skill": "AWS",
+      "frequency": 3468
+    },
+    {
+      "country": "United States",
+      "skill": "TensorFlow",
+      "frequency": 3419
+    },
+    {
+      "country": "United States",
+      "skill": "Scikit-learn",
+      "frequency": 3415
+    },
+    {
+      "country": "United States",
+      "skill": "Computer Vision",
+      "frequency": 3394
+    },
+    {
+      "country": "United States",
+      "skill": "Python",
+      "frequency": 3393
+    },
+    {
+      "country": "United States",
+      "skill": "R",
+      "frequency": 3352
+    },
+    {
+      "country": "United States",
+      "skill": "GCP",
+      "frequency": 3346
+    },
+    {
+      "country": "United States",
+      "skill": "PyTorch",
+      "frequency": 3343
+    },
+    {
+      "country": "United States",
+      "skill": "SQL",
+      "frequency": 3337
+    },
+    {
+      "country": "United States",
+      "skill": "Azure",
+      "frequency": 3333
+    },
+    {
+      "country": "United States",
+      "skill": "NLP",
+      "frequency": 3330
+    }
+  ],
+  "top5_per_country": [
+    {
+      "country": "Australia",
+      "skill": "GCP",
+      "frequency": 3468
+    },
+    {
+      "country": "Australia",
+      "skill": "Azure",
+      "frequency": 3431
+    },
+    {
+      "country": "Australia",
+      "skill": "AWS",
+      "frequency": 3425
+    },
+    {
+      "country": "Australia",
+      "skill": "NLP",
+      "frequency": 3419
+    },
+    {
+      "country": "Australia",
+      "skill": "Computer Vision",
+      "frequency": 3381
+    },
+    {
+      "country": "Canada",
+      "skill": "AWS",
+      "frequency": 3449
+    },
+    {
+      "country": "Canada",
+      "skill": "TensorFlow",
+      "frequency": 3437
+    },
+    {
+      "country": "Canada",
+      "skill": "Scikit-learn",
+      "frequency": 3410
+    },
+    {
+      "country": "Canada",
+      "skill": "R",
+      "frequency": 3399
+    },
+    {
+      "country": "Canada",
+      "skill": "NLP",
+      "frequency": 3390
+    },
+    {
+      "country": "Germany",
+      "skill": "GCP",
+      "frequency": 3500
+    },
+    {
+      "country": "Germany",
+      "skill": "TensorFlow",
+      "frequency": 3464
+    },
+    {
+      "country": "Germany",
+      "skill": "Scikit-learn",
+      "frequency": 3450
+    },
+    {
+      "country": "Germany",
+      "skill": "SQL",
+      "frequency": 3440
+    },
+    {
+      "country": "Germany",
+      "skill": "Python",
+      "frequency": 3425
+    },
+    {
+      "country": "India",
+      "skill": "NLP",
+      "frequency": 3471
+    },
+    {
+      "country": "India",
+      "skill": "AWS",
+      "frequency": 3466
+    },
+    {
+      "country": "India",
+      "skill": "Azure",
+      "frequency": 3461
+    },
+    {
+      "country": "India",
+      "skill": "GCP",
+      "frequency": 3445
+    },
+    {
+      "country": "India",
+      "skill": "Python",
+      "frequency": 3405
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "Azure",
+      "frequency": 3555
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "SQL",
+      "frequency": 3522
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "Python",
+      "frequency": 3477
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "Scikit-learn",
+      "frequency": 3475
+    },
+    {
+      "country": "United Kingdom",
+      "skill": "TensorFlow",
+      "frequency": 3462
+    },
+    {
+      "country": "United States",
+      "skill": "AWS",
+      "frequency": 3468
+    },
+    {
+      "country": "United States",
+      "skill": "TensorFlow",
+      "frequency": 3419
+    },
+    {
+      "country": "United States",
+      "skill": "Scikit-learn",
+      "frequency": 3415
+    },
+    {
+      "country": "United States",
+      "skill": "Computer Vision",
+      "frequency": 3394
+    },
+    {
+      "country": "United States",
+      "skill": "Python",
+      "frequency": 3393
+    }
+  ],
+  "salary_by_skill": [
+    {
+      "skill": "AWS",
+      "n_jobs": 20638,
+      "mean_salary": 111063,
+      "median_salary": 107587,
+      "min_salary": 57754,
+      "max_salary": 167468,
+      "sd_salary": 37026
+    },
+    {
+      "skill": "GCP",
+      "n_jobs": 20552,
+      "mean_salary": 110991,
+      "median_salary": 107730,
+      "min_salary": 57608,
+      "max_salary": 167468,
+      "sd_salary": 37053
+    },
+    {
+      "skill": "TensorFlow",
+      "n_jobs": 20552,
+      "mean_salary": 111062,
+      "median_salary": 107664,
+      "min_salary": 57754,
+      "max_salary": 167468,
+      "sd_salary": 37097
+    },
+    {
+      "skill": "Azure",
+      "n_jobs": 20517,
+      "mean_salary": 110452,
+      "median_salary": 107332,
+      "min_salary": 57608,
+      "max_salary": 167468,
+      "sd_salary": 37186
+    },
+    {
+      "skill": "Scikit-learn",
+      "n_jobs": 20511,
+      "mean_salary": 110587,
+      "median_salary": 107512,
+      "min_salary": 57664,
+      "max_salary": 167431,
+      "sd_salary": 36950
+    },
+    {
+      "skill": "NLP",
+      "n_jobs": 20414,
+      "mean_salary": 110733,
+      "median_salary": 107516,
+      "min_salary": 57756,
+      "max_salary": 167431,
+      "sd_salary": 36992
+    },
+    {
+      "skill": "Python",
+      "n_jobs": 20396,
+      "mean_salary": 110478,
+      "median_salary": 107454,
+      "min_salary": 57780,
+      "max_salary": 167468,
+      "sd_salary": 36973
+    },
+    {
+      "skill": "SQL",
+      "n_jobs": 20322,
+      "mean_salary": 111016,
+      "median_salary": 107597,
+      "min_salary": 57608,
+      "max_salary": 167341,
+      "sd_salary": 37016
+    },
+    {
+      "skill": "Computer Vision",
+      "n_jobs": 20313,
+      "mean_salary": 110606,
+      "median_salary": 107414,
+      "min_salary": 57608,
+      "max_salary": 167406,
+      "sd_salary": 37017
+    },
+    {
+      "skill": "R",
+      "n_jobs": 20205,
+      "mean_salary": 110974,
+      "median_salary": 107479,
+      "min_salary": 57795,
+      "max_salary": 167431,
+      "sd_salary": 37144
+    },
+    {
+      "skill": "PyTorch",
+      "n_jobs": 20185,
+      "mean_salary": 111055,
+      "median_salary": 107539,
+      "min_salary": 57608,
+      "max_salary": 167185,
+      "sd_salary": 36979
+    }
+  ],
+  "skill_year_country": [
+    {
+      "posted_year": 2020,
+      "country": "Australia",
+      "skill": "PyTorch",
+      "frequency": 514
+    },
+    {
+      "posted_year": 2020,
+      "country": "Australia",
+      "skill": "Computer Vision",
+      "frequency": 508
+    },
+    {
+      "posted_year": 2020,
+      "country": "Australia",
+      "skill": "SQL",
+      "frequency": 506
+    },
+    {
+      "posted_year": 2020,
+      "country": "Australia",
+      "skill": "NLP",
+      "frequency": 501
+    },
+    {
+      "posted_year": 2020,
+      "country": "Australia",
+      "skill": "Python",
+      "frequency": 497
+    },
+    {
+      "posted_year": 2020,
+      "country": "Australia",
+      "skill": "GCP",
+      "frequency": 489
+    },
+    {
+      "posted_year": 2020,
+      "country": "Australia",
+      "skill": "Scikit-learn",
+      "frequency": 487
+    },
+    {
+      "posted_year": 2020,
+      "country": "Australia",
+      "skill": "AWS",
+      "frequency": 486
+    },
+    {
+      "posted_year": 2020,
+      "country": "Australia",
+      "skill": "Azure",
+      "frequency": 484
+    },
+    {
+      "posted_year": 2020,
+      "country": "Australia",
+      "skill": "TensorFlow",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2020,
+      "country": "Australia",
+      "skill": "R",
+      "frequency": 455
+    },
+    {
+      "posted_year": 2020,
+      "country": "Canada",
+      "skill": "R",
+      "frequency": 497
+    },
+    {
+      "posted_year": 2020,
+      "country": "Canada",
+      "skill": "TensorFlow",
+      "frequency": 490
+    },
+    {
+      "posted_year": 2020,
+      "country": "Canada",
+      "skill": "NLP",
+      "frequency": 480
+    },
+    {
+      "posted_year": 2020,
+      "country": "Canada",
+      "skill": "AWS",
+      "frequency": 479
+    },
+    {
+      "posted_year": 2020,
+      "country": "Canada",
+      "skill": "Scikit-learn",
+      "frequency": 474
+    },
+    {
+      "posted_year": 2020,
+      "country": "Canada",
+      "skill": "Computer Vision",
+      "frequency": 473
+    },
+    {
+      "posted_year": 2020,
+      "country": "Canada",
+      "skill": "GCP",
+      "frequency": 472
+    },
+    {
+      "posted_year": 2020,
+      "country": "Canada",
+      "skill": "Python",
+      "frequency": 466
+    },
+    {
+      "posted_year": 2020,
+      "country": "Canada",
+      "skill": "Azure",
+      "frequency": 462
+    },
+    {
+      "posted_year": 2020,
+      "country": "Canada",
+      "skill": "SQL",
+      "frequency": 457
+    },
+    {
+      "posted_year": 2020,
+      "country": "Canada",
+      "skill": "PyTorch",
+      "frequency": 455
+    },
+    {
+      "posted_year": 2020,
+      "country": "Germany",
+      "skill": "Scikit-learn",
+      "frequency": 517
+    },
+    {
+      "posted_year": 2020,
+      "country": "Germany",
+      "skill": "NLP",
+      "frequency": 508
+    },
+    {
+      "posted_year": 2020,
+      "country": "Germany",
+      "skill": "SQL",
+      "frequency": 504
+    },
+    {
+      "posted_year": 2020,
+      "country": "Germany",
+      "skill": "GCP",
+      "frequency": 501
+    },
+    {
+      "posted_year": 2020,
+      "country": "Germany",
+      "skill": "Azure",
+      "frequency": 500
+    },
+    {
+      "posted_year": 2020,
+      "country": "Germany",
+      "skill": "Python",
+      "frequency": 499
+    },
+    {
+      "posted_year": 2020,
+      "country": "Germany",
+      "skill": "TensorFlow",
+      "frequency": 497
+    },
+    {
+      "posted_year": 2020,
+      "country": "Germany",
+      "skill": "PyTorch",
+      "frequency": 493
+    },
+    {
+      "posted_year": 2020,
+      "country": "Germany",
+      "skill": "Computer Vision",
+      "frequency": 490
+    },
+    {
+      "posted_year": 2020,
+      "country": "Germany",
+      "skill": "R",
+      "frequency": 488
+    },
+    {
+      "posted_year": 2020,
+      "country": "Germany",
+      "skill": "AWS",
+      "frequency": 484
+    },
+    {
+      "posted_year": 2020,
+      "country": "India",
+      "skill": "AWS",
+      "frequency": 547
+    },
+    {
+      "posted_year": 2020,
+      "country": "India",
+      "skill": "Azure",
+      "frequency": 523
+    },
+    {
+      "posted_year": 2020,
+      "country": "India",
+      "skill": "Computer Vision",
+      "frequency": 514
+    },
+    {
+      "posted_year": 2020,
+      "country": "India",
+      "skill": "TensorFlow",
+      "frequency": 502
+    },
+    {
+      "posted_year": 2020,
+      "country": "India",
+      "skill": "R",
+      "frequency": 500
+    },
+    {
+      "posted_year": 2020,
+      "country": "India",
+      "skill": "Scikit-learn",
+      "frequency": 500
+    },
+    {
+      "posted_year": 2020,
+      "country": "India",
+      "skill": "NLP",
+      "frequency": 489
+    },
+    {
+      "posted_year": 2020,
+      "country": "India",
+      "skill": "PyTorch",
+      "frequency": 485
+    },
+    {
+      "posted_year": 2020,
+      "country": "India",
+      "skill": "SQL",
+      "frequency": 485
+    },
+    {
+      "posted_year": 2020,
+      "country": "India",
+      "skill": "Python",
+      "frequency": 475
+    },
+    {
+      "posted_year": 2020,
+      "country": "India",
+      "skill": "GCP",
+      "frequency": 471
+    },
+    {
+      "posted_year": 2020,
+      "country": "United Kingdom",
+      "skill": "Azure",
+      "frequency": 528
+    },
+    {
+      "posted_year": 2020,
+      "country": "United Kingdom",
+      "skill": "GCP",
+      "frequency": 513
+    },
+    {
+      "posted_year": 2020,
+      "country": "United Kingdom",
+      "skill": "Python",
+      "frequency": 510
+    },
+    {
+      "posted_year": 2020,
+      "country": "United Kingdom",
+      "skill": "Scikit-learn",
+      "frequency": 508
+    },
+    {
+      "posted_year": 2020,
+      "country": "United Kingdom",
+      "skill": "TensorFlow",
+      "frequency": 508
+    },
+    {
+      "posted_year": 2020,
+      "country": "United Kingdom",
+      "skill": "SQL",
+      "frequency": 502
+    },
+    {
+      "posted_year": 2020,
+      "country": "United Kingdom",
+      "skill": "R",
+      "frequency": 501
+    },
+    {
+      "posted_year": 2020,
+      "country": "United Kingdom",
+      "skill": "PyTorch",
+      "frequency": 493
+    },
+    {
+      "posted_year": 2020,
+      "country": "United Kingdom",
+      "skill": "NLP",
+      "frequency": 488
+    },
+    {
+      "posted_year": 2020,
+      "country": "United Kingdom",
+      "skill": "Computer Vision",
+      "frequency": 486
+    },
+    {
+      "posted_year": 2020,
+      "country": "United Kingdom",
+      "skill": "AWS",
+      "frequency": 481
+    },
+    {
+      "posted_year": 2020,
+      "country": "United States",
+      "skill": "SQL",
+      "frequency": 513
+    },
+    {
+      "posted_year": 2020,
+      "country": "United States",
+      "skill": "NLP",
+      "frequency": 503
+    },
+    {
+      "posted_year": 2020,
+      "country": "United States",
+      "skill": "Azure",
+      "frequency": 500
+    },
+    {
+      "posted_year": 2020,
+      "country": "United States",
+      "skill": "AWS",
+      "frequency": 492
+    },
+    {
+      "posted_year": 2020,
+      "country": "United States",
+      "skill": "Scikit-learn",
+      "frequency": 492
+    },
+    {
+      "posted_year": 2020,
+      "country": "United States",
+      "skill": "GCP",
+      "frequency": 485
+    },
+    {
+      "posted_year": 2020,
+      "country": "United States",
+      "skill": "Python",
+      "frequency": 485
+    },
+    {
+      "posted_year": 2020,
+      "country": "United States",
+      "skill": "TensorFlow",
+      "frequency": 485
+    },
+    {
+      "posted_year": 2020,
+      "country": "United States",
+      "skill": "Computer Vision",
+      "frequency": 467
+    },
+    {
+      "posted_year": 2020,
+      "country": "United States",
+      "skill": "PyTorch",
+      "frequency": 465
+    },
+    {
+      "posted_year": 2020,
+      "country": "United States",
+      "skill": "R",
+      "frequency": 452
+    },
+    {
+      "posted_year": 2021,
+      "country": "Australia",
+      "skill": "GCP",
+      "frequency": 517
+    },
+    {
+      "posted_year": 2021,
+      "country": "Australia",
+      "skill": "Azure",
+      "frequency": 514
+    },
+    {
+      "posted_year": 2021,
+      "country": "Australia",
+      "skill": "Scikit-learn",
+      "frequency": 491
+    },
+    {
+      "posted_year": 2021,
+      "country": "Australia",
+      "skill": "Computer Vision",
+      "frequency": 486
+    },
+    {
+      "posted_year": 2021,
+      "country": "Australia",
+      "skill": "NLP",
+      "frequency": 475
+    },
+    {
+      "posted_year": 2021,
+      "country": "Australia",
+      "skill": "R",
+      "frequency": 475
+    },
+    {
+      "posted_year": 2021,
+      "country": "Australia",
+      "skill": "TensorFlow",
+      "frequency": 465
+    },
+    {
+      "posted_year": 2021,
+      "country": "Australia",
+      "skill": "PyTorch",
+      "frequency": 464
+    },
+    {
+      "posted_year": 2021,
+      "country": "Australia",
+      "skill": "AWS",
+      "frequency": 454
+    },
+    {
+      "posted_year": 2021,
+      "country": "Australia",
+      "skill": "Python",
+      "frequency": 447
+    },
+    {
+      "posted_year": 2021,
+      "country": "Australia",
+      "skill": "SQL",
+      "frequency": 440
+    },
+    {
+      "posted_year": 2021,
+      "country": "Canada",
+      "skill": "TensorFlow",
+      "frequency": 545
+    },
+    {
+      "posted_year": 2021,
+      "country": "Canada",
+      "skill": "SQL",
+      "frequency": 535
+    },
+    {
+      "posted_year": 2021,
+      "country": "Canada",
+      "skill": "PyTorch",
+      "frequency": 526
+    },
+    {
+      "posted_year": 2021,
+      "country": "Canada",
+      "skill": "R",
+      "frequency": 519
+    },
+    {
+      "posted_year": 2021,
+      "country": "Canada",
+      "skill": "Python",
+      "frequency": 517
+    },
+    {
+      "posted_year": 2021,
+      "country": "Canada",
+      "skill": "AWS",
+      "frequency": 501
+    },
+    {
+      "posted_year": 2021,
+      "country": "Canada",
+      "skill": "Computer Vision",
+      "frequency": 495
+    },
+    {
+      "posted_year": 2021,
+      "country": "Canada",
+      "skill": "Azure",
+      "frequency": 492
+    },
+    {
+      "posted_year": 2021,
+      "country": "Canada",
+      "skill": "Scikit-learn",
+      "frequency": 492
+    },
+    {
+      "posted_year": 2021,
+      "country": "Canada",
+      "skill": "NLP",
+      "frequency": 491
+    },
+    {
+      "posted_year": 2021,
+      "country": "Canada",
+      "skill": "GCP",
+      "frequency": 475
+    },
+    {
+      "posted_year": 2021,
+      "country": "Germany",
+      "skill": "GCP",
+      "frequency": 523
+    },
+    {
+      "posted_year": 2021,
+      "country": "Germany",
+      "skill": "Python",
+      "frequency": 523
+    },
+    {
+      "posted_year": 2021,
+      "country": "Germany",
+      "skill": "AWS",
+      "frequency": 519
+    },
+    {
+      "posted_year": 2021,
+      "country": "Germany",
+      "skill": "TensorFlow",
+      "frequency": 512
+    },
+    {
+      "posted_year": 2021,
+      "country": "Germany",
+      "skill": "Scikit-learn",
+      "frequency": 511
+    },
+    {
+      "posted_year": 2021,
+      "country": "Germany",
+      "skill": "Computer Vision",
+      "frequency": 506
+    },
+    {
+      "posted_year": 2021,
+      "country": "Germany",
+      "skill": "SQL",
+      "frequency": 502
+    },
+    {
+      "posted_year": 2021,
+      "country": "Germany",
+      "skill": "PyTorch",
+      "frequency": 477
+    },
+    {
+      "posted_year": 2021,
+      "country": "Germany",
+      "skill": "R",
+      "frequency": 477
+    },
+    {
+      "posted_year": 2021,
+      "country": "Germany",
+      "skill": "NLP",
+      "frequency": 469
+    },
+    {
+      "posted_year": 2021,
+      "country": "Germany",
+      "skill": "Azure",
+      "frequency": 466
+    },
+    {
+      "posted_year": 2021,
+      "country": "India",
+      "skill": "AWS",
+      "frequency": 523
+    },
+    {
+      "posted_year": 2021,
+      "country": "India",
+      "skill": "TensorFlow",
+      "frequency": 492
+    },
+    {
+      "posted_year": 2021,
+      "country": "India",
+      "skill": "GCP",
+      "frequency": 491
+    },
+    {
+      "posted_year": 2021,
+      "country": "India",
+      "skill": "Scikit-learn",
+      "frequency": 484
+    },
+    {
+      "posted_year": 2021,
+      "country": "India",
+      "skill": "Azure",
+      "frequency": 480
+    },
+    {
+      "posted_year": 2021,
+      "country": "India",
+      "skill": "Computer Vision",
+      "frequency": 473
+    },
+    {
+      "posted_year": 2021,
+      "country": "India",
+      "skill": "NLP",
+      "frequency": 467
+    },
+    {
+      "posted_year": 2021,
+      "country": "India",
+      "skill": "Python",
+      "frequency": 457
+    },
+    {
+      "posted_year": 2021,
+      "country": "India",
+      "skill": "SQL",
+      "frequency": 454
+    },
+    {
+      "posted_year": 2021,
+      "country": "India",
+      "skill": "R",
+      "frequency": 445
+    },
+    {
+      "posted_year": 2021,
+      "country": "India",
+      "skill": "PyTorch",
+      "frequency": 443
+    },
+    {
+      "posted_year": 2021,
+      "country": "United Kingdom",
+      "skill": "SQL",
+      "frequency": 508
+    },
+    {
+      "posted_year": 2021,
+      "country": "United Kingdom",
+      "skill": "Azure",
+      "frequency": 507
+    },
+    {
+      "posted_year": 2021,
+      "country": "United Kingdom",
+      "skill": "Scikit-learn",
+      "frequency": 507
+    },
+    {
+      "posted_year": 2021,
+      "country": "United Kingdom",
+      "skill": "Computer Vision",
+      "frequency": 496
+    },
+    {
+      "posted_year": 2021,
+      "country": "United Kingdom",
+      "skill": "Python",
+      "frequency": 496
+    },
+    {
+      "posted_year": 2021,
+      "country": "United Kingdom",
+      "skill": "R",
+      "frequency": 490
+    },
+    {
+      "posted_year": 2021,
+      "country": "United Kingdom",
+      "skill": "GCP",
+      "frequency": 487
+    },
+    {
+      "posted_year": 2021,
+      "country": "United Kingdom",
+      "skill": "PyTorch",
+      "frequency": 487
+    },
+    {
+      "posted_year": 2021,
+      "country": "United Kingdom",
+      "skill": "TensorFlow",
+      "frequency": 481
+    },
+    {
+      "posted_year": 2021,
+      "country": "United Kingdom",
+      "skill": "NLP",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2021,
+      "country": "United Kingdom",
+      "skill": "AWS",
+      "frequency": 469
+    },
+    {
+      "posted_year": 2021,
+      "country": "United States",
+      "skill": "PyTorch",
+      "frequency": 495
+    },
+    {
+      "posted_year": 2021,
+      "country": "United States",
+      "skill": "AWS",
+      "frequency": 481
+    },
+    {
+      "posted_year": 2021,
+      "country": "United States",
+      "skill": "GCP",
+      "frequency": 475
+    },
+    {
+      "posted_year": 2021,
+      "country": "United States",
+      "skill": "TensorFlow",
+      "frequency": 469
+    },
+    {
+      "posted_year": 2021,
+      "country": "United States",
+      "skill": "R",
+      "frequency": 467
+    },
+    {
+      "posted_year": 2021,
+      "country": "United States",
+      "skill": "SQL",
+      "frequency": 466
+    },
+    {
+      "posted_year": 2021,
+      "country": "United States",
+      "skill": "Azure",
+      "frequency": 460
+    },
+    {
+      "posted_year": 2021,
+      "country": "United States",
+      "skill": "Scikit-learn",
+      "frequency": 459
+    },
+    {
+      "posted_year": 2021,
+      "country": "United States",
+      "skill": "Python",
+      "frequency": 457
+    },
+    {
+      "posted_year": 2021,
+      "country": "United States",
+      "skill": "NLP",
+      "frequency": 454
+    },
+    {
+      "posted_year": 2021,
+      "country": "United States",
+      "skill": "Computer Vision",
+      "frequency": 452
+    },
+    {
+      "posted_year": 2022,
+      "country": "Australia",
+      "skill": "AWS",
+      "frequency": 506
+    },
+    {
+      "posted_year": 2022,
+      "country": "Australia",
+      "skill": "GCP",
+      "frequency": 497
+    },
+    {
+      "posted_year": 2022,
+      "country": "Australia",
+      "skill": "NLP",
+      "frequency": 486
+    },
+    {
+      "posted_year": 2022,
+      "country": "Australia",
+      "skill": "R",
+      "frequency": 480
+    },
+    {
+      "posted_year": 2022,
+      "country": "Australia",
+      "skill": "Scikit-learn",
+      "frequency": 478
+    },
+    {
+      "posted_year": 2022,
+      "country": "Australia",
+      "skill": "Azure",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2022,
+      "country": "Australia",
+      "skill": "Computer Vision",
+      "frequency": 475
+    },
+    {
+      "posted_year": 2022,
+      "country": "Australia",
+      "skill": "PyTorch",
+      "frequency": 469
+    },
+    {
+      "posted_year": 2022,
+      "country": "Australia",
+      "skill": "TensorFlow",
+      "frequency": 467
+    },
+    {
+      "posted_year": 2022,
+      "country": "Australia",
+      "skill": "SQL",
+      "frequency": 460
+    },
+    {
+      "posted_year": 2022,
+      "country": "Australia",
+      "skill": "Python",
+      "frequency": 454
+    },
+    {
+      "posted_year": 2022,
+      "country": "Canada",
+      "skill": "NLP",
+      "frequency": 488
+    },
+    {
+      "posted_year": 2022,
+      "country": "Canada",
+      "skill": "Computer Vision",
+      "frequency": 477
+    },
+    {
+      "posted_year": 2022,
+      "country": "Canada",
+      "skill": "GCP",
+      "frequency": 477
+    },
+    {
+      "posted_year": 2022,
+      "country": "Canada",
+      "skill": "TensorFlow",
+      "frequency": 475
+    },
+    {
+      "posted_year": 2022,
+      "country": "Canada",
+      "skill": "Scikit-learn",
+      "frequency": 473
+    },
+    {
+      "posted_year": 2022,
+      "country": "Canada",
+      "skill": "PyTorch",
+      "frequency": 472
+    },
+    {
+      "posted_year": 2022,
+      "country": "Canada",
+      "skill": "AWS",
+      "frequency": 471
+    },
+    {
+      "posted_year": 2022,
+      "country": "Canada",
+      "skill": "SQL",
+      "frequency": 462
+    },
+    {
+      "posted_year": 2022,
+      "country": "Canada",
+      "skill": "Python",
+      "frequency": 461
+    },
+    {
+      "posted_year": 2022,
+      "country": "Canada",
+      "skill": "R",
+      "frequency": 459
+    },
+    {
+      "posted_year": 2022,
+      "country": "Canada",
+      "skill": "Azure",
+      "frequency": 458
+    },
+    {
+      "posted_year": 2022,
+      "country": "Germany",
+      "skill": "SQL",
+      "frequency": 510
+    },
+    {
+      "posted_year": 2022,
+      "country": "Germany",
+      "skill": "Computer Vision",
+      "frequency": 503
+    },
+    {
+      "posted_year": 2022,
+      "country": "Germany",
+      "skill": "Scikit-learn",
+      "frequency": 501
+    },
+    {
+      "posted_year": 2022,
+      "country": "Germany",
+      "skill": "NLP",
+      "frequency": 496
+    },
+    {
+      "posted_year": 2022,
+      "country": "Germany",
+      "skill": "TensorFlow",
+      "frequency": 494
+    },
+    {
+      "posted_year": 2022,
+      "country": "Germany",
+      "skill": "GCP",
+      "frequency": 493
+    },
+    {
+      "posted_year": 2022,
+      "country": "Germany",
+      "skill": "PyTorch",
+      "frequency": 491
+    },
+    {
+      "posted_year": 2022,
+      "country": "Germany",
+      "skill": "R",
+      "frequency": 474
+    },
+    {
+      "posted_year": 2022,
+      "country": "Germany",
+      "skill": "AWS",
+      "frequency": 473
+    },
+    {
+      "posted_year": 2022,
+      "country": "Germany",
+      "skill": "Python",
+      "frequency": 456
+    },
+    {
+      "posted_year": 2022,
+      "country": "Germany",
+      "skill": "Azure",
+      "frequency": 452
+    },
+    {
+      "posted_year": 2022,
+      "country": "India",
+      "skill": "NLP",
+      "frequency": 520
+    },
+    {
+      "posted_year": 2022,
+      "country": "India",
+      "skill": "Python",
+      "frequency": 515
+    },
+    {
+      "posted_year": 2022,
+      "country": "India",
+      "skill": "Computer Vision",
+      "frequency": 507
+    },
+    {
+      "posted_year": 2022,
+      "country": "India",
+      "skill": "SQL",
+      "frequency": 502
+    },
+    {
+      "posted_year": 2022,
+      "country": "India",
+      "skill": "Scikit-learn",
+      "frequency": 502
+    },
+    {
+      "posted_year": 2022,
+      "country": "India",
+      "skill": "Azure",
+      "frequency": 494
+    },
+    {
+      "posted_year": 2022,
+      "country": "India",
+      "skill": "TensorFlow",
+      "frequency": 484
+    },
+    {
+      "posted_year": 2022,
+      "country": "India",
+      "skill": "AWS",
+      "frequency": 483
+    },
+    {
+      "posted_year": 2022,
+      "country": "India",
+      "skill": "PyTorch",
+      "frequency": 482
+    },
+    {
+      "posted_year": 2022,
+      "country": "India",
+      "skill": "GCP",
+      "frequency": 480
+    },
+    {
+      "posted_year": 2022,
+      "country": "India",
+      "skill": "R",
+      "frequency": 474
+    },
+    {
+      "posted_year": 2022,
+      "country": "United Kingdom",
+      "skill": "Azure",
+      "frequency": 530
+    },
+    {
+      "posted_year": 2022,
+      "country": "United Kingdom",
+      "skill": "R",
+      "frequency": 510
+    },
+    {
+      "posted_year": 2022,
+      "country": "United Kingdom",
+      "skill": "NLP",
+      "frequency": 508
+    },
+    {
+      "posted_year": 2022,
+      "country": "United Kingdom",
+      "skill": "TensorFlow",
+      "frequency": 501
+    },
+    {
+      "posted_year": 2022,
+      "country": "United Kingdom",
+      "skill": "Python",
+      "frequency": 498
+    },
+    {
+      "posted_year": 2022,
+      "country": "United Kingdom",
+      "skill": "AWS",
+      "frequency": 494
+    },
+    {
+      "posted_year": 2022,
+      "country": "United Kingdom",
+      "skill": "Scikit-learn",
+      "frequency": 494
+    },
+    {
+      "posted_year": 2022,
+      "country": "United Kingdom",
+      "skill": "SQL",
+      "frequency": 475
+    },
+    {
+      "posted_year": 2022,
+      "country": "United Kingdom",
+      "skill": "Computer Vision",
+      "frequency": 472
+    },
+    {
+      "posted_year": 2022,
+      "country": "United Kingdom",
+      "skill": "PyTorch",
+      "frequency": 471
+    },
+    {
+      "posted_year": 2022,
+      "country": "United Kingdom",
+      "skill": "GCP",
+      "frequency": 467
+    },
+    {
+      "posted_year": 2022,
+      "country": "United States",
+      "skill": "Python",
+      "frequency": 518
+    },
+    {
+      "posted_year": 2022,
+      "country": "United States",
+      "skill": "R",
+      "frequency": 517
+    },
+    {
+      "posted_year": 2022,
+      "country": "United States",
+      "skill": "GCP",
+      "frequency": 513
+    },
+    {
+      "posted_year": 2022,
+      "country": "United States",
+      "skill": "Computer Vision",
+      "frequency": 508
+    },
+    {
+      "posted_year": 2022,
+      "country": "United States",
+      "skill": "Scikit-learn",
+      "frequency": 506
+    },
+    {
+      "posted_year": 2022,
+      "country": "United States",
+      "skill": "NLP",
+      "frequency": 505
+    },
+    {
+      "posted_year": 2022,
+      "country": "United States",
+      "skill": "AWS",
+      "frequency": 502
+    },
+    {
+      "posted_year": 2022,
+      "country": "United States",
+      "skill": "SQL",
+      "frequency": 498
+    },
+    {
+      "posted_year": 2022,
+      "country": "United States",
+      "skill": "Azure",
+      "frequency": 496
+    },
+    {
+      "posted_year": 2022,
+      "country": "United States",
+      "skill": "TensorFlow",
+      "frequency": 496
+    },
+    {
+      "posted_year": 2022,
+      "country": "United States",
+      "skill": "PyTorch",
+      "frequency": 480
+    },
+    {
+      "posted_year": 2023,
+      "country": "Australia",
+      "skill": "TensorFlow",
+      "frequency": 491
+    },
+    {
+      "posted_year": 2023,
+      "country": "Australia",
+      "skill": "Azure",
+      "frequency": 489
+    },
+    {
+      "posted_year": 2023,
+      "country": "Australia",
+      "skill": "AWS",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2023,
+      "country": "Australia",
+      "skill": "Scikit-learn",
+      "frequency": 473
+    },
+    {
+      "posted_year": 2023,
+      "country": "Australia",
+      "skill": "Computer Vision",
+      "frequency": 471
+    },
+    {
+      "posted_year": 2023,
+      "country": "Australia",
+      "skill": "NLP",
+      "frequency": 470
+    },
+    {
+      "posted_year": 2023,
+      "country": "Australia",
+      "skill": "SQL",
+      "frequency": 467
+    },
+    {
+      "posted_year": 2023,
+      "country": "Australia",
+      "skill": "PyTorch",
+      "frequency": 461
+    },
+    {
+      "posted_year": 2023,
+      "country": "Australia",
+      "skill": "GCP",
+      "frequency": 457
+    },
+    {
+      "posted_year": 2023,
+      "country": "Australia",
+      "skill": "Python",
+      "frequency": 444
+    },
+    {
+      "posted_year": 2023,
+      "country": "Australia",
+      "skill": "R",
+      "frequency": 438
+    },
+    {
+      "posted_year": 2023,
+      "country": "Canada",
+      "skill": "Azure",
+      "frequency": 503
+    },
+    {
+      "posted_year": 2023,
+      "country": "Canada",
+      "skill": "TensorFlow",
+      "frequency": 493
+    },
+    {
+      "posted_year": 2023,
+      "country": "Canada",
+      "skill": "AWS",
+      "frequency": 492
+    },
+    {
+      "posted_year": 2023,
+      "country": "Canada",
+      "skill": "Computer Vision",
+      "frequency": 489
+    },
+    {
+      "posted_year": 2023,
+      "country": "Canada",
+      "skill": "NLP",
+      "frequency": 486
+    },
+    {
+      "posted_year": 2023,
+      "country": "Canada",
+      "skill": "SQL",
+      "frequency": 486
+    },
+    {
+      "posted_year": 2023,
+      "country": "Canada",
+      "skill": "R",
+      "frequency": 481
+    },
+    {
+      "posted_year": 2023,
+      "country": "Canada",
+      "skill": "Scikit-learn",
+      "frequency": 477
+    },
+    {
+      "posted_year": 2023,
+      "country": "Canada",
+      "skill": "GCP",
+      "frequency": 474
+    },
+    {
+      "posted_year": 2023,
+      "country": "Canada",
+      "skill": "PyTorch",
+      "frequency": 474
+    },
+    {
+      "posted_year": 2023,
+      "country": "Canada",
+      "skill": "Python",
+      "frequency": 450
+    },
+    {
+      "posted_year": 2023,
+      "country": "Germany",
+      "skill": "TensorFlow",
+      "frequency": 495
+    },
+    {
+      "posted_year": 2023,
+      "country": "Germany",
+      "skill": "PyTorch",
+      "frequency": 491
+    },
+    {
+      "posted_year": 2023,
+      "country": "Germany",
+      "skill": "Scikit-learn",
+      "frequency": 488
+    },
+    {
+      "posted_year": 2023,
+      "country": "Germany",
+      "skill": "GCP",
+      "frequency": 485
+    },
+    {
+      "posted_year": 2023,
+      "country": "Germany",
+      "skill": "Azure",
+      "frequency": 484
+    },
+    {
+      "posted_year": 2023,
+      "country": "Germany",
+      "skill": "NLP",
+      "frequency": 478
+    },
+    {
+      "posted_year": 2023,
+      "country": "Germany",
+      "skill": "SQL",
+      "frequency": 477
+    },
+    {
+      "posted_year": 2023,
+      "country": "Germany",
+      "skill": "Computer Vision",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2023,
+      "country": "Germany",
+      "skill": "AWS",
+      "frequency": 466
+    },
+    {
+      "posted_year": 2023,
+      "country": "Germany",
+      "skill": "Python",
+      "frequency": 466
+    },
+    {
+      "posted_year": 2023,
+      "country": "Germany",
+      "skill": "R",
+      "frequency": 462
+    },
+    {
+      "posted_year": 2023,
+      "country": "India",
+      "skill": "NLP",
+      "frequency": 530
+    },
+    {
+      "posted_year": 2023,
+      "country": "India",
+      "skill": "R",
+      "frequency": 502
+    },
+    {
+      "posted_year": 2023,
+      "country": "India",
+      "skill": "GCP",
+      "frequency": 494
+    },
+    {
+      "posted_year": 2023,
+      "country": "India",
+      "skill": "PyTorch",
+      "frequency": 488
+    },
+    {
+      "posted_year": 2023,
+      "country": "India",
+      "skill": "Azure",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2023,
+      "country": "India",
+      "skill": "SQL",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2023,
+      "country": "India",
+      "skill": "Scikit-learn",
+      "frequency": 471
+    },
+    {
+      "posted_year": 2023,
+      "country": "India",
+      "skill": "TensorFlow",
+      "frequency": 465
+    },
+    {
+      "posted_year": 2023,
+      "country": "India",
+      "skill": "AWS",
+      "frequency": 456
+    },
+    {
+      "posted_year": 2023,
+      "country": "India",
+      "skill": "Python",
+      "frequency": 444
+    },
+    {
+      "posted_year": 2023,
+      "country": "India",
+      "skill": "Computer Vision",
+      "frequency": 418
+    },
+    {
+      "posted_year": 2023,
+      "country": "United Kingdom",
+      "skill": "SQL",
+      "frequency": 514
+    },
+    {
+      "posted_year": 2023,
+      "country": "United Kingdom",
+      "skill": "GCP",
+      "frequency": 506
+    },
+    {
+      "posted_year": 2023,
+      "country": "United Kingdom",
+      "skill": "NLP",
+      "frequency": 495
+    },
+    {
+      "posted_year": 2023,
+      "country": "United Kingdom",
+      "skill": "Azure",
+      "frequency": 493
+    },
+    {
+      "posted_year": 2023,
+      "country": "United Kingdom",
+      "skill": "Python",
+      "frequency": 487
+    },
+    {
+      "posted_year": 2023,
+      "country": "United Kingdom",
+      "skill": "Computer Vision",
+      "frequency": 483
+    },
+    {
+      "posted_year": 2023,
+      "country": "United Kingdom",
+      "skill": "AWS",
+      "frequency": 477
+    },
+    {
+      "posted_year": 2023,
+      "country": "United Kingdom",
+      "skill": "Scikit-learn",
+      "frequency": 477
+    },
+    {
+      "posted_year": 2023,
+      "country": "United Kingdom",
+      "skill": "TensorFlow",
+      "frequency": 474
+    },
+    {
+      "posted_year": 2023,
+      "country": "United Kingdom",
+      "skill": "PyTorch",
+      "frequency": 473
+    },
+    {
+      "posted_year": 2023,
+      "country": "United Kingdom",
+      "skill": "R",
+      "frequency": 459
+    },
+    {
+      "posted_year": 2023,
+      "country": "United States",
+      "skill": "Computer Vision",
+      "frequency": 510
+    },
+    {
+      "posted_year": 2023,
+      "country": "United States",
+      "skill": "Scikit-learn",
+      "frequency": 505
+    },
+    {
+      "posted_year": 2023,
+      "country": "United States",
+      "skill": "Azure",
+      "frequency": 496
+    },
+    {
+      "posted_year": 2023,
+      "country": "United States",
+      "skill": "AWS",
+      "frequency": 493
+    },
+    {
+      "posted_year": 2023,
+      "country": "United States",
+      "skill": "Python",
+      "frequency": 486
+    },
+    {
+      "posted_year": 2023,
+      "country": "United States",
+      "skill": "NLP",
+      "frequency": 478
+    },
+    {
+      "posted_year": 2023,
+      "country": "United States",
+      "skill": "SQL",
+      "frequency": 478
+    },
+    {
+      "posted_year": 2023,
+      "country": "United States",
+      "skill": "R",
+      "frequency": 459
+    },
+    {
+      "posted_year": 2023,
+      "country": "United States",
+      "skill": "TensorFlow",
+      "frequency": 459
+    },
+    {
+      "posted_year": 2023,
+      "country": "United States",
+      "skill": "PyTorch",
+      "frequency": 455
+    },
+    {
+      "posted_year": 2023,
+      "country": "United States",
+      "skill": "GCP",
+      "frequency": 453
+    },
+    {
+      "posted_year": 2024,
+      "country": "Australia",
+      "skill": "AWS",
+      "frequency": 527
+    },
+    {
+      "posted_year": 2024,
+      "country": "Australia",
+      "skill": "Python",
+      "frequency": 521
+    },
+    {
+      "posted_year": 2024,
+      "country": "Australia",
+      "skill": "GCP",
+      "frequency": 512
+    },
+    {
+      "posted_year": 2024,
+      "country": "Australia",
+      "skill": "TensorFlow",
+      "frequency": 512
+    },
+    {
+      "posted_year": 2024,
+      "country": "Australia",
+      "skill": "Azure",
+      "frequency": 510
+    },
+    {
+      "posted_year": 2024,
+      "country": "Australia",
+      "skill": "Computer Vision",
+      "frequency": 506
+    },
+    {
+      "posted_year": 2024,
+      "country": "Australia",
+      "skill": "NLP",
+      "frequency": 500
+    },
+    {
+      "posted_year": 2024,
+      "country": "Australia",
+      "skill": "PyTorch",
+      "frequency": 500
+    },
+    {
+      "posted_year": 2024,
+      "country": "Australia",
+      "skill": "Scikit-learn",
+      "frequency": 499
+    },
+    {
+      "posted_year": 2024,
+      "country": "Australia",
+      "skill": "SQL",
+      "frequency": 494
+    },
+    {
+      "posted_year": 2024,
+      "country": "Australia",
+      "skill": "R",
+      "frequency": 489
+    },
+    {
+      "posted_year": 2024,
+      "country": "Canada",
+      "skill": "AWS",
+      "frequency": 541
+    },
+    {
+      "posted_year": 2024,
+      "country": "Canada",
+      "skill": "Scikit-learn",
+      "frequency": 535
+    },
+    {
+      "posted_year": 2024,
+      "country": "Canada",
+      "skill": "Azure",
+      "frequency": 523
+    },
+    {
+      "posted_year": 2024,
+      "country": "Canada",
+      "skill": "NLP",
+      "frequency": 521
+    },
+    {
+      "posted_year": 2024,
+      "country": "Canada",
+      "skill": "PyTorch",
+      "frequency": 514
+    },
+    {
+      "posted_year": 2024,
+      "country": "Canada",
+      "skill": "R",
+      "frequency": 507
+    },
+    {
+      "posted_year": 2024,
+      "country": "Canada",
+      "skill": "Python",
+      "frequency": 505
+    },
+    {
+      "posted_year": 2024,
+      "country": "Canada",
+      "skill": "Computer Vision",
+      "frequency": 499
+    },
+    {
+      "posted_year": 2024,
+      "country": "Canada",
+      "skill": "GCP",
+      "frequency": 492
+    },
+    {
+      "posted_year": 2024,
+      "country": "Canada",
+      "skill": "TensorFlow",
+      "frequency": 483
+    },
+    {
+      "posted_year": 2024,
+      "country": "Canada",
+      "skill": "SQL",
+      "frequency": 478
+    },
+    {
+      "posted_year": 2024,
+      "country": "Germany",
+      "skill": "Azure",
+      "frequency": 516
+    },
+    {
+      "posted_year": 2024,
+      "country": "Germany",
+      "skill": "AWS",
+      "frequency": 512
+    },
+    {
+      "posted_year": 2024,
+      "country": "Germany",
+      "skill": "Python",
+      "frequency": 511
+    },
+    {
+      "posted_year": 2024,
+      "country": "Germany",
+      "skill": "SQL",
+      "frequency": 510
+    },
+    {
+      "posted_year": 2024,
+      "country": "Germany",
+      "skill": "Scikit-learn",
+      "frequency": 506
+    },
+    {
+      "posted_year": 2024,
+      "country": "Germany",
+      "skill": "TensorFlow",
+      "frequency": 503
+    },
+    {
+      "posted_year": 2024,
+      "country": "Germany",
+      "skill": "R",
+      "frequency": 488
+    },
+    {
+      "posted_year": 2024,
+      "country": "Germany",
+      "skill": "Computer Vision",
+      "frequency": 485
+    },
+    {
+      "posted_year": 2024,
+      "country": "Germany",
+      "skill": "GCP",
+      "frequency": 485
+    },
+    {
+      "posted_year": 2024,
+      "country": "Germany",
+      "skill": "PyTorch",
+      "frequency": 458
+    },
+    {
+      "posted_year": 2024,
+      "country": "Germany",
+      "skill": "NLP",
+      "frequency": 454
+    },
+    {
+      "posted_year": 2024,
+      "country": "India",
+      "skill": "Computer Vision",
+      "frequency": 506
+    },
+    {
+      "posted_year": 2024,
+      "country": "India",
+      "skill": "SQL",
+      "frequency": 506
+    },
+    {
+      "posted_year": 2024,
+      "country": "India",
+      "skill": "GCP",
+      "frequency": 499
+    },
+    {
+      "posted_year": 2024,
+      "country": "India",
+      "skill": "Azure",
+      "frequency": 489
+    },
+    {
+      "posted_year": 2024,
+      "country": "India",
+      "skill": "AWS",
+      "frequency": 488
+    },
+    {
+      "posted_year": 2024,
+      "country": "India",
+      "skill": "NLP",
+      "frequency": 480
+    },
+    {
+      "posted_year": 2024,
+      "country": "India",
+      "skill": "Python",
+      "frequency": 474
+    },
+    {
+      "posted_year": 2024,
+      "country": "India",
+      "skill": "R",
+      "frequency": 473
+    },
+    {
+      "posted_year": 2024,
+      "country": "India",
+      "skill": "TensorFlow",
+      "frequency": 471
+    },
+    {
+      "posted_year": 2024,
+      "country": "India",
+      "skill": "PyTorch",
+      "frequency": 469
+    },
+    {
+      "posted_year": 2024,
+      "country": "India",
+      "skill": "Scikit-learn",
+      "frequency": 467
+    },
+    {
+      "posted_year": 2024,
+      "country": "United Kingdom",
+      "skill": "NLP",
+      "frequency": 506
+    },
+    {
+      "posted_year": 2024,
+      "country": "United Kingdom",
+      "skill": "SQL",
+      "frequency": 503
+    },
+    {
+      "posted_year": 2024,
+      "country": "United Kingdom",
+      "skill": "Azure",
+      "frequency": 502
+    },
+    {
+      "posted_year": 2024,
+      "country": "United Kingdom",
+      "skill": "GCP",
+      "frequency": 502
+    },
+    {
+      "posted_year": 2024,
+      "country": "United Kingdom",
+      "skill": "Python",
+      "frequency": 502
+    },
+    {
+      "posted_year": 2024,
+      "country": "United Kingdom",
+      "skill": "R",
+      "frequency": 502
+    },
+    {
+      "posted_year": 2024,
+      "country": "United Kingdom",
+      "skill": "AWS",
+      "frequency": 498
+    },
+    {
+      "posted_year": 2024,
+      "country": "United Kingdom",
+      "skill": "PyTorch",
+      "frequency": 495
+    },
+    {
+      "posted_year": 2024,
+      "country": "United Kingdom",
+      "skill": "Scikit-learn",
+      "frequency": 492
+    },
+    {
+      "posted_year": 2024,
+      "country": "United Kingdom",
+      "skill": "TensorFlow",
+      "frequency": 484
+    },
+    {
+      "posted_year": 2024,
+      "country": "United Kingdom",
+      "skill": "Computer Vision",
+      "frequency": 470
+    },
+    {
+      "posted_year": 2024,
+      "country": "United States",
+      "skill": "AWS",
+      "frequency": 513
+    },
+    {
+      "posted_year": 2024,
+      "country": "United States",
+      "skill": "PyTorch",
+      "frequency": 497
+    },
+    {
+      "posted_year": 2024,
+      "country": "United States",
+      "skill": "Python",
+      "frequency": 495
+    },
+    {
+      "posted_year": 2024,
+      "country": "United States",
+      "skill": "R",
+      "frequency": 495
+    },
+    {
+      "posted_year": 2024,
+      "country": "United States",
+      "skill": "TensorFlow",
+      "frequency": 495
+    },
+    {
+      "posted_year": 2024,
+      "country": "United States",
+      "skill": "Computer Vision",
+      "frequency": 488
+    },
+    {
+      "posted_year": 2024,
+      "country": "United States",
+      "skill": "Scikit-learn",
+      "frequency": 483
+    },
+    {
+      "posted_year": 2024,
+      "country": "United States",
+      "skill": "GCP",
+      "frequency": 480
+    },
+    {
+      "posted_year": 2024,
+      "country": "United States",
+      "skill": "NLP",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2024,
+      "country": "United States",
+      "skill": "Azure",
+      "frequency": 454
+    },
+    {
+      "posted_year": 2024,
+      "country": "United States",
+      "skill": "SQL",
+      "frequency": 438
+    },
+    {
+      "posted_year": 2025,
+      "country": "Australia",
+      "skill": "NLP",
+      "frequency": 482
+    },
+    {
+      "posted_year": 2025,
+      "country": "Australia",
+      "skill": "GCP",
+      "frequency": 481
+    },
+    {
+      "posted_year": 2025,
+      "country": "Australia",
+      "skill": "SQL",
+      "frequency": 481
+    },
+    {
+      "posted_year": 2025,
+      "country": "Australia",
+      "skill": "PyTorch",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2025,
+      "country": "Australia",
+      "skill": "Python",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2025,
+      "country": "Australia",
+      "skill": "R",
+      "frequency": 469
+    },
+    {
+      "posted_year": 2025,
+      "country": "Australia",
+      "skill": "TensorFlow",
+      "frequency": 469
+    },
+    {
+      "posted_year": 2025,
+      "country": "Australia",
+      "skill": "AWS",
+      "frequency": 467
+    },
+    {
+      "posted_year": 2025,
+      "country": "Australia",
+      "skill": "Scikit-learn",
+      "frequency": 465
+    },
+    {
+      "posted_year": 2025,
+      "country": "Australia",
+      "skill": "Azure",
+      "frequency": 463
+    },
+    {
+      "posted_year": 2025,
+      "country": "Australia",
+      "skill": "Computer Vision",
+      "frequency": 453
+    },
+    {
+      "posted_year": 2025,
+      "country": "Canada",
+      "skill": "NLP",
+      "frequency": 464
+    },
+    {
+      "posted_year": 2025,
+      "country": "Canada",
+      "skill": "TensorFlow",
+      "frequency": 464
+    },
+    {
+      "posted_year": 2025,
+      "country": "Canada",
+      "skill": "Scikit-learn",
+      "frequency": 463
+    },
+    {
+      "posted_year": 2025,
+      "country": "Canada",
+      "skill": "PyTorch",
+      "frequency": 451
+    },
+    {
+      "posted_year": 2025,
+      "country": "Canada",
+      "skill": "AWS",
+      "frequency": 448
+    },
+    {
+      "posted_year": 2025,
+      "country": "Canada",
+      "skill": "Python",
+      "frequency": 442
+    },
+    {
+      "posted_year": 2025,
+      "country": "Canada",
+      "skill": "GCP",
+      "frequency": 438
+    },
+    {
+      "posted_year": 2025,
+      "country": "Canada",
+      "skill": "Azure",
+      "frequency": 435
+    },
+    {
+      "posted_year": 2025,
+      "country": "Canada",
+      "skill": "SQL",
+      "frequency": 435
+    },
+    {
+      "posted_year": 2025,
+      "country": "Canada",
+      "skill": "R",
+      "frequency": 420
+    },
+    {
+      "posted_year": 2025,
+      "country": "Canada",
+      "skill": "Computer Vision",
+      "frequency": 417
+    },
+    {
+      "posted_year": 2025,
+      "country": "Germany",
+      "skill": "GCP",
+      "frequency": 523
+    },
+    {
+      "posted_year": 2025,
+      "country": "Germany",
+      "skill": "Python",
+      "frequency": 503
+    },
+    {
+      "posted_year": 2025,
+      "country": "Germany",
+      "skill": "TensorFlow",
+      "frequency": 488
+    },
+    {
+      "posted_year": 2025,
+      "country": "Germany",
+      "skill": "Computer Vision",
+      "frequency": 485
+    },
+    {
+      "posted_year": 2025,
+      "country": "Germany",
+      "skill": "Azure",
+      "frequency": 481
+    },
+    {
+      "posted_year": 2025,
+      "country": "Germany",
+      "skill": "AWS",
+      "frequency": 480
+    },
+    {
+      "posted_year": 2025,
+      "country": "Germany",
+      "skill": "R",
+      "frequency": 475
+    },
+    {
+      "posted_year": 2025,
+      "country": "Germany",
+      "skill": "NLP",
+      "frequency": 472
+    },
+    {
+      "posted_year": 2025,
+      "country": "Germany",
+      "skill": "SQL",
+      "frequency": 470
+    },
+    {
+      "posted_year": 2025,
+      "country": "Germany",
+      "skill": "PyTorch",
+      "frequency": 456
+    },
+    {
+      "posted_year": 2025,
+      "country": "Germany",
+      "skill": "Scikit-learn",
+      "frequency": 456
+    },
+    {
+      "posted_year": 2025,
+      "country": "India",
+      "skill": "GCP",
+      "frequency": 528
+    },
+    {
+      "posted_year": 2025,
+      "country": "India",
+      "skill": "Python",
+      "frequency": 524
+    },
+    {
+      "posted_year": 2025,
+      "country": "India",
+      "skill": "Azure",
+      "frequency": 511
+    },
+    {
+      "posted_year": 2025,
+      "country": "India",
+      "skill": "R",
+      "frequency": 501
+    },
+    {
+      "posted_year": 2025,
+      "country": "India",
+      "skill": "Scikit-learn",
+      "frequency": 492
+    },
+    {
+      "posted_year": 2025,
+      "country": "India",
+      "skill": "NLP",
+      "frequency": 491
+    },
+    {
+      "posted_year": 2025,
+      "country": "India",
+      "skill": "SQL",
+      "frequency": 485
+    },
+    {
+      "posted_year": 2025,
+      "country": "India",
+      "skill": "Computer Vision",
+      "frequency": 479
+    },
+    {
+      "posted_year": 2025,
+      "country": "India",
+      "skill": "PyTorch",
+      "frequency": 479
+    },
+    {
+      "posted_year": 2025,
+      "country": "India",
+      "skill": "TensorFlow",
+      "frequency": 477
+    },
+    {
+      "posted_year": 2025,
+      "country": "India",
+      "skill": "AWS",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2025,
+      "country": "United Kingdom",
+      "skill": "SQL",
+      "frequency": 518
+    },
+    {
+      "posted_year": 2025,
+      "country": "United Kingdom",
+      "skill": "TensorFlow",
+      "frequency": 517
+    },
+    {
+      "posted_year": 2025,
+      "country": "United Kingdom",
+      "skill": "Azure",
+      "frequency": 511
+    },
+    {
+      "posted_year": 2025,
+      "country": "United Kingdom",
+      "skill": "PyTorch",
+      "frequency": 509
+    },
+    {
+      "posted_year": 2025,
+      "country": "United Kingdom",
+      "skill": "AWS",
+      "frequency": 506
+    },
+    {
+      "posted_year": 2025,
+      "country": "United Kingdom",
+      "skill": "R",
+      "frequency": 503
+    },
+    {
+      "posted_year": 2025,
+      "country": "United Kingdom",
+      "skill": "Scikit-learn",
+      "frequency": 500
+    },
+    {
+      "posted_year": 2025,
+      "country": "United Kingdom",
+      "skill": "Computer Vision",
+      "frequency": 498
+    },
+    {
+      "posted_year": 2025,
+      "country": "United Kingdom",
+      "skill": "GCP",
+      "frequency": 485
+    },
+    {
+      "posted_year": 2025,
+      "country": "United Kingdom",
+      "skill": "Python",
+      "frequency": 481
+    },
+    {
+      "posted_year": 2025,
+      "country": "United Kingdom",
+      "skill": "NLP",
+      "frequency": 479
+    },
+    {
+      "posted_year": 2025,
+      "country": "United States",
+      "skill": "PyTorch",
+      "frequency": 499
+    },
+    {
+      "posted_year": 2025,
+      "country": "United States",
+      "skill": "TensorFlow",
+      "frequency": 495
+    },
+    {
+      "posted_year": 2025,
+      "country": "United States",
+      "skill": "Computer Vision",
+      "frequency": 487
+    },
+    {
+      "posted_year": 2025,
+      "country": "United States",
+      "skill": "AWS",
+      "frequency": 486
+    },
+    {
+      "posted_year": 2025,
+      "country": "United States",
+      "skill": "R",
+      "frequency": 485
+    },
+    {
+      "posted_year": 2025,
+      "country": "United States",
+      "skill": "Scikit-learn",
+      "frequency": 485
+    },
+    {
+      "posted_year": 2025,
+      "country": "United States",
+      "skill": "GCP",
+      "frequency": 484
+    },
+    {
+      "posted_year": 2025,
+      "country": "United States",
+      "skill": "Python",
+      "frequency": 484
+    },
+    {
+      "posted_year": 2025,
+      "country": "United States",
+      "skill": "SQL",
+      "frequency": 468
+    },
+    {
+      "posted_year": 2025,
+      "country": "United States",
+      "skill": "Azure",
+      "frequency": 465
+    },
+    {
+      "posted_year": 2025,
+      "country": "United States",
+      "skill": "NLP",
+      "frequency": 463
+    },
+    {
+      "posted_year": 2026,
+      "country": "Australia",
+      "skill": "GCP",
+      "frequency": 515
+    },
+    {
+      "posted_year": 2026,
+      "country": "Australia",
+      "skill": "AWS",
+      "frequency": 509
+    },
+    {
+      "posted_year": 2026,
+      "country": "Australia",
+      "skill": "NLP",
+      "frequency": 505
+    },
+    {
+      "posted_year": 2026,
+      "country": "Australia",
+      "skill": "TensorFlow",
+      "frequency": 498
+    },
+    {
+      "posted_year": 2026,
+      "country": "Australia",
+      "skill": "Azure",
+      "frequency": 495
+    },
+    {
+      "posted_year": 2026,
+      "country": "Australia",
+      "skill": "Python",
+      "frequency": 495
+    },
+    {
+      "posted_year": 2026,
+      "country": "Australia",
+      "skill": "R",
+      "frequency": 494
+    },
+    {
+      "posted_year": 2026,
+      "country": "Australia",
+      "skill": "Computer Vision",
+      "frequency": 482
+    },
+    {
+      "posted_year": 2026,
+      "country": "Australia",
+      "skill": "Scikit-learn",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2026,
+      "country": "Australia",
+      "skill": "PyTorch",
+      "frequency": 475
+    },
+    {
+      "posted_year": 2026,
+      "country": "Australia",
+      "skill": "SQL",
+      "frequency": 470
+    },
+    {
+      "posted_year": 2026,
+      "country": "Canada",
+      "skill": "Python",
+      "frequency": 521
+    },
+    {
+      "posted_year": 2026,
+      "country": "Canada",
+      "skill": "AWS",
+      "frequency": 517
+    },
+    {
+      "posted_year": 2026,
+      "country": "Canada",
+      "skill": "R",
+      "frequency": 516
+    },
+    {
+      "posted_year": 2026,
+      "country": "Canada",
+      "skill": "GCP",
+      "frequency": 506
+    },
+    {
+      "posted_year": 2026,
+      "country": "Canada",
+      "skill": "Azure",
+      "frequency": 505
+    },
+    {
+      "posted_year": 2026,
+      "country": "Canada",
+      "skill": "Scikit-learn",
+      "frequency": 496
+    },
+    {
+      "posted_year": 2026,
+      "country": "Canada",
+      "skill": "Computer Vision",
+      "frequency": 488
+    },
+    {
+      "posted_year": 2026,
+      "country": "Canada",
+      "skill": "TensorFlow",
+      "frequency": 487
+    },
+    {
+      "posted_year": 2026,
+      "country": "Canada",
+      "skill": "PyTorch",
+      "frequency": 486
+    },
+    {
+      "posted_year": 2026,
+      "country": "Canada",
+      "skill": "SQL",
+      "frequency": 479
+    },
+    {
+      "posted_year": 2026,
+      "country": "Canada",
+      "skill": "NLP",
+      "frequency": 460
+    },
+    {
+      "posted_year": 2026,
+      "country": "Germany",
+      "skill": "GCP",
+      "frequency": 490
+    },
+    {
+      "posted_year": 2026,
+      "country": "Germany",
+      "skill": "PyTorch",
+      "frequency": 489
+    },
+    {
+      "posted_year": 2026,
+      "country": "Germany",
+      "skill": "R",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2026,
+      "country": "Germany",
+      "skill": "TensorFlow",
+      "frequency": 475
+    },
+    {
+      "posted_year": 2026,
+      "country": "Germany",
+      "skill": "Computer Vision",
+      "frequency": 473
+    },
+    {
+      "posted_year": 2026,
+      "country": "Germany",
+      "skill": "AWS",
+      "frequency": 472
+    },
+    {
+      "posted_year": 2026,
+      "country": "Germany",
+      "skill": "NLP",
+      "frequency": 472
+    },
+    {
+      "posted_year": 2026,
+      "country": "Germany",
+      "skill": "Scikit-learn",
+      "frequency": 471
+    },
+    {
+      "posted_year": 2026,
+      "country": "Germany",
+      "skill": "Python",
+      "frequency": 467
+    },
+    {
+      "posted_year": 2026,
+      "country": "Germany",
+      "skill": "SQL",
+      "frequency": 467
+    },
+    {
+      "posted_year": 2026,
+      "country": "Germany",
+      "skill": "Azure",
+      "frequency": 460
+    },
+    {
+      "posted_year": 2026,
+      "country": "India",
+      "skill": "Python",
+      "frequency": 516
+    },
+    {
+      "posted_year": 2026,
+      "country": "India",
+      "skill": "TensorFlow",
+      "frequency": 501
+    },
+    {
+      "posted_year": 2026,
+      "country": "India",
+      "skill": "R",
+      "frequency": 500
+    },
+    {
+      "posted_year": 2026,
+      "country": "India",
+      "skill": "NLP",
+      "frequency": 494
+    },
+    {
+      "posted_year": 2026,
+      "country": "India",
+      "skill": "AWS",
+      "frequency": 493
+    },
+    {
+      "posted_year": 2026,
+      "country": "India",
+      "skill": "Azure",
+      "frequency": 488
+    },
+    {
+      "posted_year": 2026,
+      "country": "India",
+      "skill": "PyTorch",
+      "frequency": 486
+    },
+    {
+      "posted_year": 2026,
+      "country": "India",
+      "skill": "GCP",
+      "frequency": 482
+    },
+    {
+      "posted_year": 2026,
+      "country": "India",
+      "skill": "Scikit-learn",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2026,
+      "country": "India",
+      "skill": "Computer Vision",
+      "frequency": 472
+    },
+    {
+      "posted_year": 2026,
+      "country": "India",
+      "skill": "SQL",
+      "frequency": 465
+    },
+    {
+      "posted_year": 2026,
+      "country": "United Kingdom",
+      "skill": "Computer Vision",
+      "frequency": 508
+    },
+    {
+      "posted_year": 2026,
+      "country": "United Kingdom",
+      "skill": "NLP",
+      "frequency": 503
+    },
+    {
+      "posted_year": 2026,
+      "country": "United Kingdom",
+      "skill": "Python",
+      "frequency": 503
+    },
+    {
+      "posted_year": 2026,
+      "country": "United Kingdom",
+      "skill": "SQL",
+      "frequency": 502
+    },
+    {
+      "posted_year": 2026,
+      "country": "United Kingdom",
+      "skill": "AWS",
+      "frequency": 499
+    },
+    {
+      "posted_year": 2026,
+      "country": "United Kingdom",
+      "skill": "GCP",
+      "frequency": 499
+    },
+    {
+      "posted_year": 2026,
+      "country": "United Kingdom",
+      "skill": "Scikit-learn",
+      "frequency": 497
+    },
+    {
+      "posted_year": 2026,
+      "country": "United Kingdom",
+      "skill": "TensorFlow",
+      "frequency": 497
+    },
+    {
+      "posted_year": 2026,
+      "country": "United Kingdom",
+      "skill": "PyTorch",
+      "frequency": 490
+    },
+    {
+      "posted_year": 2026,
+      "country": "United Kingdom",
+      "skill": "Azure",
+      "frequency": 484
+    },
+    {
+      "posted_year": 2026,
+      "country": "United Kingdom",
+      "skill": "R",
+      "frequency": 454
+    },
+    {
+      "posted_year": 2026,
+      "country": "United States",
+      "skill": "TensorFlow",
+      "frequency": 520
+    },
+    {
+      "posted_year": 2026,
+      "country": "United States",
+      "skill": "AWS",
+      "frequency": 501
+    },
+    {
+      "posted_year": 2026,
+      "country": "United States",
+      "skill": "Scikit-learn",
+      "frequency": 485
+    },
+    {
+      "posted_year": 2026,
+      "country": "United States",
+      "skill": "Computer Vision",
+      "frequency": 482
+    },
+    {
+      "posted_year": 2026,
+      "country": "United States",
+      "skill": "R",
+      "frequency": 477
+    },
+    {
+      "posted_year": 2026,
+      "country": "United States",
+      "skill": "SQL",
+      "frequency": 476
+    },
+    {
+      "posted_year": 2026,
+      "country": "United States",
+      "skill": "Python",
+      "frequency": 468
+    },
+    {
+      "posted_year": 2026,
+      "country": "United States",
+      "skill": "Azure",
+      "frequency": 462
+    },
+    {
+      "posted_year": 2026,
+      "country": "United States",
+      "skill": "GCP",
+      "frequency": 456
+    },
+    {
+      "posted_year": 2026,
+      "country": "United States",
+      "skill": "PyTorch",
+      "frequency": 452
+    },
+    {
+      "posted_year": 2026,
+      "country": "United States",
+      "skill": "NLP",
+      "frequency": 451
+    }
+  ],
+  "skill_by_experience": [
+    {
+      "experience_level": "Entry",
+      "skill": "Azure",
+      "frequency": 6972
+    },
+    {
+      "experience_level": "Entry",
+      "skill": "Scikit-learn",
+      "frequency": 6861
+    },
+    {
+      "experience_level": "Entry",
+      "skill": "Python",
+      "frequency": 6850
+    },
+    {
+      "experience_level": "Entry",
+      "skill": "TensorFlow",
+      "frequency": 6830
+    },
+    {
+      "experience_level": "Entry",
+      "skill": "GCP",
+      "frequency": 6823
+    },
+    {
+      "experience_level": "Entry",
+      "skill": "AWS",
+      "frequency": 6811
+    },
+    {
+      "experience_level": "Entry",
+      "skill": "Computer Vision",
+      "frequency": 6799
+    },
+    {
+      "experience_level": "Entry",
+      "skill": "NLP",
+      "frequency": 6792
+    },
+    {
+      "experience_level": "Entry",
+      "skill": "R",
+      "frequency": 6721
+    },
+    {
+      "experience_level": "Entry",
+      "skill": "SQL",
+      "frequency": 6715
+    },
+    {
+      "experience_level": "Entry",
+      "skill": "PyTorch",
+      "frequency": 6633
+    },
+    {
+      "experience_level": "Mid",
+      "skill": "AWS",
+      "frequency": 6899
+    },
+    {
+      "experience_level": "Mid",
+      "skill": "Scikit-learn",
+      "frequency": 6898
+    },
+    {
+      "experience_level": "Mid",
+      "skill": "NLP",
+      "frequency": 6855
+    },
+    {
+      "experience_level": "Mid",
+      "skill": "Python",
+      "frequency": 6853
+    },
+    {
+      "experience_level": "Mid",
+      "skill": "GCP",
+      "frequency": 6837
+    },
+    {
+      "experience_level": "Mid",
+      "skill": "Computer Vision",
+      "frequency": 6813
+    },
+    {
+      "experience_level": "Mid",
+      "skill": "SQL",
+      "frequency": 6810
+    },
+    {
+      "experience_level": "Mid",
+      "skill": "PyTorch",
+      "frequency": 6799
+    },
+    {
+      "experience_level": "Mid",
+      "skill": "TensorFlow",
+      "frequency": 6798
+    },
+    {
+      "experience_level": "Mid",
+      "skill": "Azure",
+      "frequency": 6754
+    },
+    {
+      "experience_level": "Mid",
+      "skill": "R",
+      "frequency": 6689
+    },
+    {
+      "experience_level": "Senior",
+      "skill": "AWS",
+      "frequency": 6928
+    },
+    {
+      "experience_level": "Senior",
+      "skill": "TensorFlow",
+      "frequency": 6924
+    },
+    {
+      "experience_level": "Senior",
+      "skill": "GCP",
+      "frequency": 6892
+    },
+    {
+      "experience_level": "Senior",
+      "skill": "SQL",
+      "frequency": 6797
+    },
+    {
+      "experience_level": "Senior",
+      "skill": "R",
+      "frequency": 6795
+    },
+    {
+      "experience_level": "Senior",
+      "skill": "Azure",
+      "frequency": 6791
+    },
+    {
+      "experience_level": "Senior",
+      "skill": "NLP",
+      "frequency": 6767
+    },
+    {
+      "experience_level": "Senior",
+      "skill": "PyTorch",
+      "frequency": 6753
+    },
+    {
+      "experience_level": "Senior",
+      "skill": "Scikit-learn",
+      "frequency": 6752
+    },
+    {
+      "experience_level": "Senior",
+      "skill": "Computer Vision",
+      "frequency": 6701
+    },
+    {
+      "experience_level": "Senior",
+      "skill": "Python",
+      "frequency": 6693
+    }
+  ],
+  "skill_by_industry": [
+    {
+      "industry": "Education",
+      "skill": "Computer Vision",
+      "frequency": 4129
+    },
+    {
+      "industry": "Education",
+      "skill": "AWS",
+      "frequency": 4124
+    },
+    {
+      "industry": "Education",
+      "skill": "GCP",
+      "frequency": 4098
+    },
+    {
+      "industry": "Education",
+      "skill": "Python",
+      "frequency": 4081
+    },
+    {
+      "industry": "Education",
+      "skill": "TensorFlow",
+      "frequency": 4073
+    },
+    {
+      "industry": "Education",
+      "skill": "PyTorch",
+      "frequency": 4067
+    },
+    {
+      "industry": "Education",
+      "skill": "NLP",
+      "frequency": 4053
+    },
+    {
+      "industry": "Education",
+      "skill": "SQL",
+      "frequency": 4050
+    },
+    {
+      "industry": "Education",
+      "skill": "Azure",
+      "frequency": 4040
+    },
+    {
+      "industry": "Education",
+      "skill": "R",
+      "frequency": 4016
+    },
+    {
+      "industry": "Education",
+      "skill": "Scikit-learn",
+      "frequency": 4002
+    },
+    {
+      "industry": "Finance",
+      "skill": "AWS",
+      "frequency": 4160
+    },
+    {
+      "industry": "Finance",
+      "skill": "Python",
+      "frequency": 4151
+    },
+    {
+      "industry": "Finance",
+      "skill": "GCP",
+      "frequency": 4139
+    },
+    {
+      "industry": "Finance",
+      "skill": "Scikit-learn",
+      "frequency": 4139
+    },
+    {
+      "industry": "Finance",
+      "skill": "SQL",
+      "frequency": 4060
+    },
+    {
+      "industry": "Finance",
+      "skill": "Azure",
+      "frequency": 4056
+    },
+    {
+      "industry": "Finance",
+      "skill": "TensorFlow",
+      "frequency": 4053
+    },
+    {
+      "industry": "Finance",
+      "skill": "NLP",
+      "frequency": 4017
+    },
+    {
+      "industry": "Finance",
+      "skill": "Computer Vision",
+      "frequency": 4016
+    },
+    {
+      "industry": "Finance",
+      "skill": "R",
+      "frequency": 3999
+    },
+    {
+      "industry": "Finance",
+      "skill": "PyTorch",
+      "frequency": 3970
+    },
+    {
+      "industry": "Healthcare",
+      "skill": "NLP",
+      "frequency": 4191
+    },
+    {
+      "industry": "Healthcare",
+      "skill": "TensorFlow",
+      "frequency": 4183
+    },
+    {
+      "industry": "Healthcare",
+      "skill": "Azure",
+      "frequency": 4152
+    },
+    {
+      "industry": "Healthcare",
+      "skill": "Python",
+      "frequency": 4120
+    },
+    {
+      "industry": "Healthcare",
+      "skill": "GCP",
+      "frequency": 4110
+    },
+    {
+      "industry": "Healthcare",
+      "skill": "Scikit-learn",
+      "frequency": 4095
+    },
+    {
+      "industry": "Healthcare",
+      "skill": "SQL",
+      "frequency": 4090
+    },
+    {
+      "industry": "Healthcare",
+      "skill": "R",
+      "frequency": 4087
+    },
+    {
+      "industry": "Healthcare",
+      "skill": "AWS",
+      "frequency": 4069
+    },
+    {
+      "industry": "Healthcare",
+      "skill": "PyTorch",
+      "frequency": 3996
+    },
+    {
+      "industry": "Healthcare",
+      "skill": "Computer Vision",
+      "frequency": 3994
+    },
+    {
+      "industry": "Retail",
+      "skill": "TensorFlow",
+      "frequency": 4176
+    },
+    {
+      "industry": "Retail",
+      "skill": "GCP",
+      "frequency": 4128
+    },
+    {
+      "industry": "Retail",
+      "skill": "AWS",
+      "frequency": 4127
+    },
+    {
+      "industry": "Retail",
+      "skill": "Azure",
+      "frequency": 4122
+    },
+    {
+      "industry": "Retail",
+      "skill": "Computer Vision",
+      "frequency": 4108
+    },
+    {
+      "industry": "Retail",
+      "skill": "Scikit-learn",
+      "frequency": 4089
+    },
+    {
+      "industry": "Retail",
+      "skill": "NLP",
+      "frequency": 4032
+    },
+    {
+      "industry": "Retail",
+      "skill": "PyTorch",
+      "frequency": 4029
+    },
+    {
+      "industry": "Retail",
+      "skill": "SQL",
+      "frequency": 4004
+    },
+    {
+      "industry": "Retail",
+      "skill": "Python",
+      "frequency": 3978
+    },
+    {
+      "industry": "Retail",
+      "skill": "R",
+      "frequency": 3967
+    },
+    {
+      "industry": "Tech",
+      "skill": "Scikit-learn",
+      "frequency": 4186
+    },
+    {
+      "industry": "Tech",
+      "skill": "AWS",
+      "frequency": 4158
+    },
+    {
+      "industry": "Tech",
+      "skill": "Azure",
+      "frequency": 4147
+    },
+    {
+      "industry": "Tech",
+      "skill": "R",
+      "frequency": 4136
+    },
+    {
+      "industry": "Tech",
+      "skill": "PyTorch",
+      "frequency": 4123
+    },
+    {
+      "industry": "Tech",
+      "skill": "NLP",
+      "frequency": 4121
+    },
+    {
+      "industry": "Tech",
+      "skill": "SQL",
+      "frequency": 4118
+    },
+    {
+      "industry": "Tech",
+      "skill": "GCP",
+      "frequency": 4077
+    },
+    {
+      "industry": "Tech",
+      "skill": "TensorFlow",
+      "frequency": 4067
+    },
+    {
+      "industry": "Tech",
+      "skill": "Computer Vision",
+      "frequency": 4066
+    },
+    {
+      "industry": "Tech",
+      "skill": "Python",
+      "frequency": 4066
+    }
+  ],
+  "country_trends": [
+    {
+      "country": "USA",
+      "year": 2020,
+      "total_ai_jobs": 78050,
+      "avg_salary_usd": 109581,
+      "remote_percentage": 81,
+      "top_skill": "Python"
+    },
+    {
+      "country": "USA",
+      "year": 2021,
+      "total_ai_jobs": 5322,
+      "avg_salary_usd": 116022,
+      "remote_percentage": 30,
+      "top_skill": "Python"
+    },
+    {
+      "country": "USA",
+      "year": 2022,
+      "total_ai_jobs": 55204,
+      "avg_salary_usd": 157026,
+      "remote_percentage": 39,
+      "top_skill": "GCP"
+    },
+    {
+      "country": "USA",
+      "year": 2023,
+      "total_ai_jobs": 42906,
+      "avg_salary_usd": 139108,
+      "remote_percentage": 25,
+      "top_skill": "GCP"
+    },
+    {
+      "country": "USA",
+      "year": 2024,
+      "total_ai_jobs": 18847,
+      "avg_salary_usd": 103070,
+      "remote_percentage": 63,
+      "top_skill": "AWS"
+    },
+    {
+      "country": "USA",
+      "year": 2025,
+      "total_ai_jobs": 28264,
+      "avg_salary_usd": 157838,
+      "remote_percentage": 78,
+      "top_skill": "Computer Vision"
+    },
+    {
+      "country": "USA",
+      "year": 2026,
+      "total_ai_jobs": 49563,
+      "avg_salary_usd": 88686,
+      "remote_percentage": 29,
+      "top_skill": "Scikit-learn"
+    },
+    {
+      "country": "India",
+      "year": 2020,
+      "total_ai_jobs": 61572,
+      "avg_salary_usd": 141737,
+      "remote_percentage": 63,
+      "top_skill": "Python"
+    },
+    {
+      "country": "India",
+      "year": 2021,
+      "total_ai_jobs": 63718,
+      "avg_salary_usd": 160170,
+      "remote_percentage": 37,
+      "top_skill": "TensorFlow"
+    },
+    {
+      "country": "India",
+      "year": 2022,
+      "total_ai_jobs": 32285,
+      "avg_salary_usd": 155432,
+      "remote_percentage": 67,
+      "top_skill": "NLP"
+    },
+    {
+      "country": "India",
+      "year": 2023,
+      "total_ai_jobs": 23361,
+      "avg_salary_usd": 132495,
+      "remote_percentage": 31,
+      "top_skill": "PyTorch"
+    },
+    {
+      "country": "India",
+      "year": 2024,
+      "total_ai_jobs": 23453,
+      "avg_salary_usd": 107965,
+      "remote_percentage": 26,
+      "top_skill": "NLP"
+    },
+    {
+      "country": "India",
+      "year": 2025,
+      "total_ai_jobs": 24784,
+      "avg_salary_usd": 129592,
+      "remote_percentage": 26,
+      "top_skill": "PyTorch"
+    },
+    {
+      "country": "India",
+      "year": 2026,
+      "total_ai_jobs": 78139,
+      "avg_salary_usd": 97930,
+      "remote_percentage": 65,
+      "top_skill": "AWS"
+    },
+    {
+      "country": "Germany",
+      "year": 2020,
+      "total_ai_jobs": 30183,
+      "avg_salary_usd": 135985,
+      "remote_percentage": 69,
+      "top_skill": "Scikit-learn"
+    },
+    {
+      "country": "Germany",
+      "year": 2021,
+      "total_ai_jobs": 17048,
+      "avg_salary_usd": 108568,
+      "remote_percentage": 78,
+      "top_skill": "Azure"
+    },
+    {
+      "country": "Germany",
+      "year": 2022,
+      "total_ai_jobs": 31930,
+      "avg_salary_usd": 124738,
+      "remote_percentage": 63,
+      "top_skill": "GCP"
+    },
+    {
+      "country": "Germany",
+      "year": 2023,
+      "total_ai_jobs": 14857,
+      "avg_salary_usd": 130421,
+      "remote_percentage": 37,
+      "top_skill": "AWS"
+    },
+    {
+      "country": "Germany",
+      "year": 2024,
+      "total_ai_jobs": 48433,
+      "avg_salary_usd": 131697,
+      "remote_percentage": 40,
+      "top_skill": "Computer Vision"
+    },
+    {
+      "country": "Germany",
+      "year": 2025,
+      "total_ai_jobs": 61307,
+      "avg_salary_usd": 76942,
+      "remote_percentage": 79,
+      "top_skill": "Azure"
+    },
+    {
+      "country": "Germany",
+      "year": 2026,
+      "total_ai_jobs": 21320,
+      "avg_salary_usd": 150323,
+      "remote_percentage": 68,
+      "top_skill": "PyTorch"
+    },
+    {
+      "country": "UK",
+      "year": 2020,
+      "total_ai_jobs": 76091,
+      "avg_salary_usd": 88490,
+      "remote_percentage": 70,
+      "top_skill": "NLP"
+    },
+    {
+      "country": "UK",
+      "year": 2021,
+      "total_ai_jobs": 67009,
+      "avg_salary_usd": 138221,
+      "remote_percentage": 40,
+      "top_skill": "TensorFlow"
+    },
+    {
+      "country": "UK",
+      "year": 2022,
+      "total_ai_jobs": 39831,
+      "avg_salary_usd": 85227,
+      "remote_percentage": 84,
+      "top_skill": "PyTorch"
+    },
+    {
+      "country": "UK",
+      "year": 2023,
+      "total_ai_jobs": 37780,
+      "avg_salary_usd": 159436,
+      "remote_percentage": 69,
+      "top_skill": "Python"
+    },
+    {
+      "country": "UK",
+      "year": 2024,
+      "total_ai_jobs": 62826,
+      "avg_salary_usd": 133255,
+      "remote_percentage": 29,
+      "top_skill": "PyTorch"
+    },
+    {
+      "country": "UK",
+      "year": 2025,
+      "total_ai_jobs": 15927,
+      "avg_salary_usd": 140333,
+      "remote_percentage": 83,
+      "top_skill": "AWS"
+    },
+    {
+      "country": "UK",
+      "year": 2026,
+      "total_ai_jobs": 69344,
+      "avg_salary_usd": 77388,
+      "remote_percentage": 55,
+      "top_skill": "R"
+    },
+    {
+      "country": "Canada",
+      "year": 2020,
+      "total_ai_jobs": 27240,
+      "avg_salary_usd": 150343,
+      "remote_percentage": 74,
+      "top_skill": "R"
+    },
+    {
+      "country": "Canada",
+      "year": 2021,
+      "total_ai_jobs": 42282,
+      "avg_salary_usd": 78606,
+      "remote_percentage": 75,
+      "top_skill": "PyTorch"
+    },
+    {
+      "country": "Canada",
+      "year": 2022,
+      "total_ai_jobs": 29777,
+      "avg_salary_usd": 113169,
+      "remote_percentage": 73,
+      "top_skill": "SQL"
+    },
+    {
+      "country": "Canada",
+      "year": 2023,
+      "total_ai_jobs": 70396,
+      "avg_salary_usd": 108982,
+      "remote_percentage": 66,
+      "top_skill": "Scikit-learn"
+    },
+    {
+      "country": "Canada",
+      "year": 2024,
+      "total_ai_jobs": 72874,
+      "avg_salary_usd": 114911,
+      "remote_percentage": 71,
+      "top_skill": "R"
+    },
+    {
+      "country": "Canada",
+      "year": 2025,
+      "total_ai_jobs": 8294,
+      "avg_salary_usd": 99435,
+      "remote_percentage": 45,
+      "top_skill": "SQL"
+    },
+    {
+      "country": "Canada",
+      "year": 2026,
+      "total_ai_jobs": 4000,
+      "avg_salary_usd": 164795,
+      "remote_percentage": 54,
+      "top_skill": "PyTorch"
+    },
+    {
+      "country": "Australia",
+      "year": 2020,
+      "total_ai_jobs": 70178,
+      "avg_salary_usd": 160724,
+      "remote_percentage": 49,
+      "top_skill": "Azure"
+    },
+    {
+      "country": "Australia",
+      "year": 2021,
+      "total_ai_jobs": 50035,
+      "avg_salary_usd": 81059,
+      "remote_percentage": 30,
+      "top_skill": "Python"
+    },
+    {
+      "country": "Australia",
+      "year": 2022,
+      "total_ai_jobs": 19255,
+      "avg_salary_usd": 160260,
+      "remote_percentage": 26,
+      "top_skill": "R"
+    },
+    {
+      "country": "Australia",
+      "year": 2023,
+      "total_ai_jobs": 18251,
+      "avg_salary_usd": 134856,
+      "remote_percentage": 62,
+      "top_skill": "Scikit-learn"
+    },
+    {
+      "country": "Australia",
+      "year": 2024,
+      "total_ai_jobs": 23885,
+      "avg_salary_usd": 143568,
+      "remote_percentage": 71,
+      "top_skill": "SQL"
+    },
+    {
+      "country": "Australia",
+      "year": 2025,
+      "total_ai_jobs": 61354,
+      "avg_salary_usd": 144132,
+      "remote_percentage": 79,
+      "top_skill": "GCP"
+    },
+    {
+      "country": "Australia",
+      "year": 2026,
+      "total_ai_jobs": 57347,
+      "avg_salary_usd": 108156,
+      "remote_percentage": 71,
+      "top_skill": "GCP"
+    }
+  ],
+  "jobs_per_year": [
+    {
+      "posted_year": 2020,
+      "total_jobs": 7205
+    },
+    {
+      "posted_year": 2021,
+      "total_jobs": 7128
+    },
+    {
+      "posted_year": 2022,
+      "total_jobs": 7135
+    },
+    {
+      "posted_year": 2023,
+      "total_jobs": 7035
+    },
+    {
+      "posted_year": 2024,
+      "total_jobs": 7312
+    },
+    {
+      "posted_year": 2025,
+      "total_jobs": 7043
+    },
+    {
+      "posted_year": 2026,
+      "total_jobs": 7142
+    }
+  ]
+}
